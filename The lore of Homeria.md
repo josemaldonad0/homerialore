@@ -184,7 +184,7 @@ Meanwhile Rowan must decide:
 \* especially if the truth about his birth could shatter the faith of the kingdom itself.
 
 \---  
-On wargriffens:
+On warFaelins:
 
 The fact that they \*bound\* instead of truly fly is especially good because it creates unique combat imagery:
 
@@ -199,33 +199,60 @@ Here’s the revised world integration.
 
 \---
 
-\# The Wargriffens of Aurelion
+\# The WarFaelins of Aurelion
 
-Long before the rise of kingdoms, the high cliffs and deep forests of Aurelion belonged to the griffens.
+Long before the rise of kingdoms, the high cliffs and deep forests of Aurelion belonged to the Faelins.
 
-Most were merely dangerous predators:
+Most were merely   
+\* oversized feline beasts, Long-bodied.
 
-\* eagle-headed feline beasts,  
-\* intelligent enough to hunt in coordinated packs,  
-\* fiercely territorial,  
-\* impossible to fully domesticate.
+Broad-hipped.
 
-But among them existed a far rarer breed.
+Deep-chested.
 
-The \*\*Wargriffens\*\*.
+Heavy-shouldered.
 
-Massive, broad-shouldered, and nearly horse-sized at the chest, wargriffens possess:
+Almost soft looking until it moves.
 
-\* leonine bodies layered with dense battle-resistant hide,  
-\* hooked beaks capable of crushing armor,  
+But among them existed a far rarer breed. The Great Faelins.
+
+The \*\*WarFaelins\*\*.
+
+Massive, broad-shouldered, and nearly horse-sized at the chest, warFaelins possess:
+
 \* immense wings used not for sustained flight, but explosive mobility,  
 \* and startling intelligence rivaling that of humans.
+
+Far rarer than common faelins are the creatures historically known as:
+
+## **Great Faelins**
+
+Though many still refer to them simply as:
+
+## **WarFaelins**
+
+Great Faelins differ dramatically from their smaller cousins.
+
+They are enormous creatures.
+
+The largest rival elephants in mass.
+
+Yet despite their size they remain astonishingly agile.
+
+Their defining features are:
+
+* immense feathered wings,  
+* powerful hindquarters,  
+* reinforced shoulders,  
+* and extraordinary leaping ability.
+
+The wings do not support true flight.
 
 They do not soar like birds.
 
 They leap.
 
-A wargriffen can:
+A warFaelin can:
 
 \* clear castle walls,  
 \* descend mountainsides in controlled glides,  
@@ -234,20 +261,20 @@ A wargriffen can:
 
 But their greatest trait is loyalty.
 
-Wargriffens do not submit through taming.  
+WarFaelins do not submit through taming.  
 They choose.
 
 Once bonded, rider and beast form near-unbreakable emotional and tactical synchronization. Some tales claim the beasts can even sense their riders’ fear, grief, or intent before commands are spoken.
 
-For centuries, the rulers of Homeria built their dominance upon the legendary \*\*Vale Griffenstock\*\*.
+For centuries, the rulers of Homeria built their dominance upon the legendary \*\*Vale Faelinstock\*\*.
 
 Now only four remain.
 
 \---
 
-\# The Last Vale Wargriffens
+\# The Last Vale WarFaelins
 
-Kept within the towering royal mews beneath Valeberg Keep, the final royal wargriffens are aging relics of a fading era.
+Kept within the towering royal mews beneath Valeberg Keep, the final royal warFaelins are aging relics of a fading era.
 
 Their names are spoken with reverence.
 
@@ -259,7 +286,7 @@ Bowstring
 
 The mount of Princess Elowen Vale.
 
-Immense even by wargriffen standards, Bowstring is described as:
+Immense even by warFaelin standards, Bowstring is described as:
 
 \* terrifying in battle,  
 \* eerily intelligent,  
@@ -281,7 +308,7 @@ And from that day onward:
 \* and withdrew into near-permanent isolation.
 
 More strangely:  
-the remaining royal wargriffens soon followed her lead.
+the remaining royal warFaelins soon followed her lead.
 
 No new bonds have formed in over a decade.
 
@@ -293,33 +320,11 @@ Others believe they reject the kingdom itself.
 
 \---
 
-\# The Mystery of Rowan
-
-One of the kingdom’s most carefully guarded secrets:
-
-Bowstring does not attack Prince Rowan Vale.
-
-No one except the king and Seraphine fully appreciate the significance.
-
-The beast watches Rowan constantly whenever he nears the royal mews.
-
-Once, as a child, Rowan wandered too close to Bowstring’s enclosure after a nightmare.
-
-Instead of mauling him, the massive wargriffen lowered herself beside him and allowed the boy to sleep against her mane until morning.
-
-The stablemasters declared it a miracle.
-
-The king called it destiny.
-
-Others would call it treasonous proof if they knew.
-
-Because wargriffens do not accept false blood.
-
 \---
 
 \# The Eastern Wood Kingdom
 
-To the east lies Sylvarin, the ancient woodland realm whose riders once rivaled Homeria’s own griffen legions.
+To the east lies Sylvarin, the ancient woodland realm whose riders once rivaled Homeria’s own Faelin legions.
 
 Unlike Homeria:
 
@@ -335,13 +340,13 @@ The campaign ended disastrously.
 
 Entire battalions vanished into the woods.  
 Supply caravans disappeared overnight.  
-Survivors spoke of silent griffens descending through fog without warning.
+Survivors spoke of silent Faelins descending through fog without warning.
 
 After the conflict, Sylvarin closed itself almost entirely from foreign diplomacy.
 
 No one knows:
 
-\* whether their wargriffens still survive,  
+\* whether their warFaelins still survive,  
 \* whether they still maintain riders,  
 \* or what bargains they may have made in the aftermath of war.
 
@@ -354,7 +359,7 @@ And that she did not return unchanged.
 
 \# Revised Major Themes
 
-The wargriffens now reinforce the story’s core themes perfectly:
+The warFaelins now reinforce the story’s core themes perfectly:
 
 \#\#\# Legitimacy
 
@@ -376,14 +381,6 @@ Bowstring represents:
 \* memory,  
 \* and perhaps knowledge no human still possesses.
 
-\#\#\# Rowan’s Arc
-
-If Bowstring ultimately accepts Rowan publicly, it could become a kingdom-shaking event stronger than any legal proclamation.
-
-Because soldiers may doubt politics.
-
-But they will not doubt a wargriffen.
-
 —  
 This adds an excellent legendary dimension to Princess Elowen Vale because it turns her from merely “gifted rider” into a near-mythic exception to the rules of the world.
 
@@ -393,7 +390,7 @@ It also creates a beautiful thematic mirror:
 \* Seraphine weaponizes subtlety and vulnerability against power.  
 \* Rowan inherits the burden of both.
 
-The image of a tiny woman beside an enormous wargriffen is memorable in exactly the way fantasy legends should be.
+The image of a tiny woman beside an enormous warFaelin is memorable in exactly the way fantasy legends should be.
 
 Here’s how that lore folds naturally into the world:
 
@@ -411,7 +408,7 @@ Not because she was beautiful.
 
 But because she seemed impossible.
 
-Wargriffen riders were traditionally enormous men and women:
+WarFaelin riders were traditionally enormous men and women:
 
 \* broad-backed warriors,  
 \* powerful enough to haul meat by the quarter,  
@@ -419,7 +416,7 @@ Wargriffen riders were traditionally enormous men and women:
 
 The bonding trials themselves were brutal.
 
-A prospective rider did not “tame” a wargriffen.
+A prospective rider did not “tame” a warFaelin.
 
 They survived it.
 
@@ -481,7 +478,7 @@ At the trial’s end, both collapsed from exhaustion.
 
 And before the entire royal court, Bowstring lowered her head into Elowen’s lap.
 
-No wargriffen had ever bonded so violently.
+No warFaelin had ever bonded so violently.
 
 None so completely.
 
@@ -702,7 +699,7 @@ Prince Rowan Vale grew up under constant scrutiny.
 As a child:
 
 \* he served as page during winters at court,  
-\* cleaned the royal griffenstocks during summers,  
+\* cleaned the royal Faelinstocks during summers,  
 \* and endured endless whispers regarding his appearance.
 
 His red hair drew attention everywhere.
@@ -718,7 +715,7 @@ He was:
 
 Stablehands liked him more than nobles did.
 
-Wargriffens tolerated him more than either.
+WarFaelins tolerated him more than either.
 
 As the wars with Nhaledor intensified, threats against Elowen increased:
 
@@ -1122,7 +1119,7 @@ Despite Carmenere’s severity, Seraphine’s brothers adored her fiercely.
 
 Especially:
 
-\* Lionel Mason, eldest son and famed wargriffen rider,  
+\* Lionel Mason, eldest son and famed warFaelin rider,  
 \* and the younger twins who carried the Vale surname instead of Mason.
 
 The naming itself was quiet scandal.
@@ -1286,7 +1283,7 @@ Its people worship the Old Flame Pantheon, gods believed to protect civilization
 Though once dominant, Homeria has entered an era of decline:
 
 \* noble infighting grows worse,  
-\* wargriffen numbers diminish,  
+\* warFaelin numbers diminish,  
 \* border warfare drains resources,  
 \* and the royal succession remains uncertain.
 
@@ -1294,7 +1291,7 @@ Still, Homeria retains enormous prestige due to:
 
 \* its ancient royal line,  
 \* its military traditions,  
-\* and the legacy of the legendary Vale wargriffen riders.
+\* and the legacy of the legendary Vale warFaelin riders.
 
 The kingdom is geographically diverse:
 
@@ -1337,34 +1334,26 @@ Built atop mountainous cliffs, it serves simultaneously as:
 \* military fortress,  
 \* political capital,  
 \* ceremonial center,  
-\* and home of the remaining royal wargriffens.
+\* and home of the remaining royal warFaelins.
 
 The Keep is ancient even by Aurelion standards, expanded layer by layer over centuries.
 
-The lower caverns house the royal griffenstocks, where the remaining Vale wargriffens are kept.
+The lower caverns house the royal Faelinstocks, where the remaining Vale warFaelins are kept.
 
 \---
 
-\# THE WARGRIFFENS
+\# THE WARFAELINS
 
-Wargriffens are the supreme martial beasts of Aurelion.
+WarFaelins are the supreme martial beasts of Aurelion.
 
-Unlike ordinary griffens, wargriffens are:
+Unlike ordinary Faelins, warFaelins are:
 
 \* massive,  
 \* highly intelligent,  
 \* emotionally perceptive,  
 \* and capable of forming lifelong bonds with riders.
 
-Physically they possess:
-
-\* leonine bodies,  
-\* hooked avian beaks,  
-\* enormous talons,  
-\* dense battle-resistant hide,  
-\* and powerful wings.
-
-However, wargriffens do not truly fly.
+WarFaelins do not truly fly.
 
 They are too heavy for sustained aerial travel.
 
@@ -1376,7 +1365,7 @@ Instead, their wings allow:
 \* mountain traversal,  
 \* and devastating battlefield charges.
 
-A wargriffen can:
+A warFaelin can:
 
 \* leap fortress walls,  
 \* clear ravines,  
@@ -1389,9 +1378,9 @@ They choose riders.
 
 \---
 
-\# GRIFFEN BONDING
+\# Faelin BONDING
 
-Bonding with a wargriffen is not ceremonial.
+Bonding with a warFaelin is not ceremonial.
 
 It is violent.
 
@@ -1406,7 +1395,7 @@ Prospective riders must physically confront the beast in a grueling endurance tr
 Many are maimed.  
 Some die.
 
-Wargriffens appear to judge:
+WarFaelins appear to judge:
 
 \* resolve,  
 \* emotional strength,  
@@ -1417,9 +1406,9 @@ Once bonded, rider and beast form an intensely loyal relationship that often bor
 
 \---
 
-\# THE LAST VALE WARGRIFFENS
+\# THE LAST VALE WARFaelinS
 
-Only four royal Vale wargriffens remain alive.
+Only four royal Vale warFaelins remain alive.
 
 All reside beneath Valeberg Keep.
 
@@ -1431,11 +1420,11 @@ This is viewed as deeply ominous.
 
 \# BOWSTRING
 
-Bowstring is the most legendary living wargriffen in Aurelion.
+Bowstring is the most legendary living warFaelin in Aurelion.
 
 Description:
 
-\* enormous even by wargriffen standards,  
+\* enormous even by warFaelin standards,  
 \* silver-maned,  
 \* dark storm-feathered wings,  
 \* pale gold eyes,  
@@ -1455,7 +1444,7 @@ Strangely, Bowstring displays unusual tolerance toward Rowan Vale.
 
 \# PRINCESS ELOWEN VALE
 
-Princess Elowen Vale was the younger sister of King Aldric IV and one of the greatest wargriffen riders in history.
+Princess Elowen Vale was the younger sister of King Aldric IV and one of the greatest warFaelin riders in history.
 
 She became known as:
 
@@ -1464,7 +1453,7 @@ She became known as:
 
 Elowen was physically tiny compared to traditional riders.
 
-Most wargriffen riders were massive warriors capable of handling enormous beasts through sheer strength.
+Most warFaelin riders were massive warriors capable of handling enormous beasts through sheer strength.
 
 Elowen was:
 
@@ -1527,7 +1516,7 @@ Elowen fought unconventionally:
 Stories spread across Aurelion of:
 
 \* the tiny silver-armored rider,  
-\* atop the monstrous wargriffen,  
+\* atop the monstrous warFaelin,  
 \* descending mountains through fog.
 
 She was believed nearly unbreakable.
@@ -1612,7 +1601,7 @@ Rowan grew up under scrutiny.
 As a child he:
 
 \* served as page in winters,  
-\* cleaned griffenstocks in summers,  
+\* cleaned Faelinstocks in summers,  
 \* endured constant whispers regarding his appearance.
 
 Yet he proved:
@@ -1624,7 +1613,7 @@ Yet he proved:
 
 Stablehands respected him more quickly than nobles did.
 
-Wargriffens tolerated him more than either.
+WarFaelins tolerated him more than either.
 
 \---
 
@@ -1833,7 +1822,7 @@ Lady Carmenere and Lord Zoros had five sons before Seraphine.
 
 Among them:
 
-\* Lionel Mason, eldest heir and famed wargriffen rider.
+\* Lionel Mason, eldest heir and famed warFaelin rider.
 
 The brothers fiercely adore Seraphine despite their mother’s disappointment in having a daughter.
 
@@ -1979,13 +1968,13 @@ Known for:
 \* colossal forests,  
 \* isolationism,  
 \* ancient traditions,  
-\* and former wargriffen riders rivaling Homeria’s own.
+\* and former warFaelin riders rivaling Homeria’s own.
 
 After devastating conflicts with Nhaledor, Sylvarin withdrew from broader politics almost entirely.
 
 Rumors persist:
 
-\* surviving wargriffens still roam there,  
+\* surviving warFaelins still roam there,  
 \* Elowen spent time there during her disappearance,  
 \* and Sylvarin knows truths the rest of Aurelion has forgotten.
 
@@ -2185,7 +2174,7 @@ Sylvarins therefore emphasize:
 \* quiet living,  
 \* and emotional harmony with nature.
 
-This philosophy deeply informs their treatment of wargriffens.
+This philosophy deeply informs their treatment of warFaelins.
 
 They do not believe beasts are “owned.”
 
@@ -2260,11 +2249,11 @@ Because the ancient divide may not be as simple as either side believes.
 
 \---
 
-\# WARGRIFFENS AND DIVINE LEGACY
+\# WARFaelinS AND DIVINE LEGACY
 
-The raising and bonding of wargriffens sits at the center of these religious tensions.
+The raising and bonding of warFaelins sits at the center of these religious tensions.
 
-Wargriffens are indigenous primarily to:
+WarFaelins are indigenous primarily to:
 
 \* Homeria,  
 \* Sylvarin,  
@@ -2272,7 +2261,7 @@ Wargriffens are indigenous primarily to:
 
 Historically:
 
-\* Homerians viewed wargriffens as sacred companions requiring discipline and mutual respect.  
+\* Homerians viewed warFaelins as sacred companions requiring discipline and mutual respect.  
 \* Sylvarins viewed them as spiritual equals.  
 \* Nhaledor long coveted them but struggled to establish stable breeding or bonding traditions.
 
@@ -2290,7 +2279,7 @@ there are stranger rumors.
 
 Among kitchen gossip, forbidden texts, and fragmented priestly whispers exists a strange theory:
 
-That wargriffen breeding grounds possess unusual spiritual properties connected to:
+That warFaelin breeding grounds possess unusual spiritual properties connected to:
 
 \* fertility,  
 \* ecstasy,  
@@ -2298,7 +2287,7 @@ That wargriffen breeding grounds possess unusual spiritual properties connected 
 \* and divine communion.
 
 Nhaledoran mystics allegedly believe:  
-certain ancient wargriffen territories were blessed directly by Aureliana before her death.
+certain ancient warFaelin territories were blessed directly by Aureliana before her death.
 
 Places where:
 
@@ -2313,7 +2302,7 @@ Most Homerians dismiss such stories as northern degeneracy.
 
 Yet uncomfortable coincidences persist:
 
-\* unusual dreams near griffen territories,  
+\* unusual dreams near Faelin territories,  
 \* heightened emotional states,  
 \* fertility rites tied to ancient migration paths,  
 \* and certain mystical practices suspiciously resembling aspects of Seraphine’s curse.
@@ -2390,9 +2379,9 @@ The king is powerful, but rule depends upon maintaining balance among:
 \* trade guilds,  
 \* and regional wardens.
 
-Historically, strong kings unified these forces through charisma, military victories, and control of the wargriffens.
+Historically, strong kings unified these forces through charisma, military victories, and control of the warFaelins.
 
-But with the decline of the wargriffens and Aldric’s failing health, the equilibrium weakens.
+But with the decline of the warFaelins and Aldric’s failing health, the equilibrium weakens.
 
 \---
 
@@ -2405,7 +2394,7 @@ The ruling dynasty of Homeria.
 House Vale claims descent from:
 
 \* Homer the Beerfather,  
-\* early griffen-bonded kings,  
+\* early Faelin-bonded kings,  
 \* and the founding tribes that first united the central valleys.
 
 Traditional Vale identity centers on:
@@ -2420,7 +2409,7 @@ The Vale monarch is not merely ruler.
 They are considered:
 
 \* Keeper of the Flame,  
-\* First Warden of the Griffenstocks,  
+\* First Warden of the Faelinstocks,  
 \* and protector of the old balance between civilization and wilderness.
 
 \---
@@ -2433,7 +2422,7 @@ House Vale’s legitimacy historically relied on three pillars:
 
 The Valeberg Thistle mark reinforced divine legitimacy.
 
-\#\#\# 2\. Wargriffens
+\#\#\# 2\. WarFaelins
 
 The royal riders embodied military supremacy.
 
@@ -2444,7 +2433,7 @@ The Vales prevented noble fragmentation.
 Now all three weaken simultaneously:
 
 \* the bloodline risks ending,  
-\* the wargriffens reject riders,  
+\* the warFaelins reject riders,  
 \* and succession uncertainty encourages factionalism.
 
 Many fear the realm is entering terminal decline.
@@ -2569,7 +2558,7 @@ But because his existence challenges centuries of doctrine regarding:
 \* and sacred kingship.
 
 Some extremists quietly believe:  
-the decline of the wargriffens began with Rowan’s birth.
+the decline of the warFaelins began with Rowan’s birth.
 
 \---
 
@@ -2941,14 +2930,13 @@ The highest military office in Homeria beneath the king himself.
 
 \---
 
-\# THE GRIFFEMANE CLOAK
+\# THE FAELINMANE CLOAK
 
-The Griffemane Cloak
+The  Failenmane Cloak
 
 The true symbol of Homerian kingship.
 
-A magnificent mantle woven from ancient wargriffen mane and feather fibers.
-
+A magnificent mantle woven from ancient warFaelin mane fibers  
 The crown itself matters little culturally.
 
 The Cloak represents:
@@ -2985,7 +2973,7 @@ Because the office above it stands empty.
 
 Beastmaster of the Cloak
 
-Commander of the royal wargriffen riders.
+Commander of the royal warFaelin riders.
 
 Historically the single most prestigious martial office in Homeria.
 
@@ -3003,7 +2991,7 @@ Princess Elowen held the office at the time of her death.
 Since then:  
 no replacement has emerged.
 
-The surviving wargriffens refuse war entirely.
+The surviving warFaelins refuse war entirely.
 
 Thus Tovas became the effective military head of the kingdom by necessity rather than ambition.
 
@@ -3120,9 +3108,9 @@ Darius himself never publicly commented.
 
 Swift
 
-Darius’s wargriffen companion.
+Darius’s warFaelin companion.
 
-Golden-feathered and unusually fast for a wargriffen.
+Golden-feathered and unusually fast for a warFaelin.
 
 Swift bonded to Darius young, marking him immediately as extraordinary.
 
@@ -3132,14 +3120,14 @@ Swift fought proudly beside the royal riders.
 But after Bowstring returned alone from Elowen’s final campaign:  
 Swift abandoned the battlefield.
 
-Like the remaining royal wargriffens, Swift withdrew beneath Valeberg Keep.
+Like the remaining royal warFaelins, Swift withdrew beneath Valeberg Keep.
 
 Yet unlike the others:  
 Swift remains actively bonded to Darius.
 
 \---
 
-\# THE SILENCE OF THE WARGRIFFENS
+\# THE SILENCE OF THE WARFaelinS
 
 Perhaps most unsettling:  
 Darius did not force Swift back into war.
@@ -3155,7 +3143,7 @@ Not injury.
 
 Not rebellion.
 
-The wargriffens were waiting.
+The warFaelins were waiting.
 
 For what, nobody knows.
 
@@ -3165,13 +3153,13 @@ For what, nobody knows.
 
 The Hogpipe Inn
 
-Traditional lodging place for griffen riders visiting Valeberg.
+Traditional lodging place for Faelin riders visiting Valeberg.
 
 Located below the keep near the old training terraces.
 
 By custom, riders stay there instead of royal chambers:
 
-\* closer to the griffenstocks,  
+\* closer to the Faelinstocks,  
 \* closer to handlers,  
 \* and among ordinary soldiers.
 
@@ -3569,7 +3557,7 @@ Sasha argued that:
 
 \* the gods,  
 \* the divine schism,  
-\* wargriffens,  
+\* warFaelins,  
 \* and ancient history—
 
 contained contradictions Mouraine scholars increasingly ignored rather than investigated.
@@ -3651,7 +3639,7 @@ Its scholars study:
 \* astronomy,  
 \* medicine,  
 \* languages,  
-\* wargriffen behavior,  
+\* warFaelin behavior,  
 \* comparative mythology,  
 \* foreign cultures,  
 \* and forbidden histories.
@@ -3749,7 +3737,7 @@ As the story progresses, Erithiel becomes increasingly central because it may co
 
 \* forgotten records,  
 \* suppressed theology,  
-\* ancient wargriffen studies,  
+\* ancient warFaelin studies,  
 \* evidence regarding Elowen,  
 \* truths about the Veiled Twins,  
 \* and perhaps clues to Seraphine’s curse.
@@ -4651,15 +4639,15 @@ They:
 
 \---
 
-\# THE GRIFFEMANE CLOAK
+\# THE FAILENMANE CLOAK
 
-The Griffemane Cloak
+The Failenmane Cloak
 
 The supreme symbol of Homerian kingship.
 
 Woven from:
 
-\* ancient wargriffen mane,  
+\* ancient warFaelin mane,  
 \* feather-thread,  
 \* and dark mountain wool.
 
@@ -5397,15 +5385,13 @@ They:
 
 \---
 
-\#\# The Griffemane Cloak
-
-The Griffemane Cloak
+\#\# The Failenmane Cloak
 
 The supreme symbol of Homerian kingship.
 
 Crafted from:
 
-\* ancient wargriffen mane,  
+\* ancient warFaelin mane,  
 \* feather-thread,  
 \* dark mountain wool,  
 \* and ceremonial fastenings passed through generations.
@@ -5601,7 +5587,7 @@ Appointed by King Aldric as:
 
 \#\# First Blademaster of the Cloak
 
-the highest active military office in the kingdom after the collapse of the royal wargriffen corps.
+the highest active military office in the kingdom after the collapse of the royal warFaelin corps.
 
 Tovas is:
 
@@ -5627,7 +5613,7 @@ Magnificent.
 Hotheaded.  
 A formidable warrior.
 
-One of the few living bonded wargriffen riders.
+One of the few living bonded warFaelin riders.
 
 His mount:
 
@@ -5635,7 +5621,7 @@ His mount:
 
 Swift
 
-Swift joined the remaining royal wargriffens at Valeberg after Bowstring’s return and has refused battle ever since.
+Swift joined the remaining royal warFaelins at Valeberg after Bowstring’s return and has refused battle ever since.
 
 Darius frequently visits Swift and stays at:
 
@@ -6272,7 +6258,7 @@ A colossal man even among Stonewalkers.
 
 Common soldiers joke:
 
-\> “Fanriel is already riding a wargriffen. The beast just happens to be himself.”
+\> “Fanriel is already riding a warFaelin. The beast just happens to be himself.”
 
 Descriptions of him often sound exaggerated:
 
@@ -6968,7 +6954,7 @@ Deep Sylvarin forests contain:
 \* and hidden ruins reclaimed by nature.
 
 Many scholars believe:  
-wargriffens originally evolved in these warmer eastern ecosystems before spreading westward into Homerian ranges.
+warFaelins originally evolved in these warmer eastern ecosystems before spreading westward into Homerian ranges.
 
 \---
 
@@ -7066,7 +7052,7 @@ Known for:
 \* green rolling slopes,  
 \* cold bright air,  
 \* stone terraces,  
-\* griffen perches,  
+\* Faelin perches,  
 \* and reflective waterways.
 
 The region is famed for its serenity despite its political importance.
@@ -7108,7 +7094,7 @@ It serves primarily as:
 Many Homerian poems describe:
 
 \* reflected stars upon the lake,  
-\* wargriffens crossing its surface shadow,  
+\* warFaelins crossing its surface shadow,  
 \* or kings contemplating their burdens beside its waters.
 
 \---
@@ -7300,14 +7286,14 @@ It also deepens the Homeria/Sylvarin divide beautifully because now their separa
 but philosophical.
 
 Both peoples revere:  
-Wargriffens.
+WarFaelins.
 
 They simply disagree on what reverence means.
 
 That is sophisticated worldbuilding.
 
 And most importantly:  
-the fact the griffens themselves seem comfortable at Valeberg creates ambiguity.
+the fact the Faelins themselves seem comfortable at Valeberg creates ambiguity.
 
 Which side actually understands the beasts better?
 
@@ -7317,9 +7303,9 @@ Perfect.
 
 \---
 
-\# WARGRIFFENS & THE ICE FINGER BASIN
+\# WARFaelinS & THE ICE FINGER BASIN
 
-Wargriffens are famously drawn toward the waters of:  
+WarFaelins are famously drawn toward the waters of:  
 The Ice Finger  
 and especially:  
 The Berg Mirror.
@@ -7335,7 +7321,7 @@ Scholars have proposed:
 \* or instinctive territorial memory.
 
 Whatever the truth,  
-the Ice Finger basin has historically been the single most reliable region in Homeria for encountering true wargriffens.
+the Ice Finger basin has historically been the single most reliable region in Homeria for encountering true warFaelins.
 
 \---
 
@@ -7343,12 +7329,12 @@ the Ice Finger basin has historically been the single most reliable region in Ho
 
 Historians widely believe:  
 Valeberg Keep  
-was deliberately founded near the Berg Mirror because of wargriffen activity.
+was deliberately founded near the Berg Mirror because of warFaelin activity.
 
 Early rulers recognized:  
 control of the basin meant:
 
-\* access to griffen nesting grounds,  
+\* access to Faelin nesting grounds,  
 \* rider development,  
 \* and military supremacy.
 
@@ -7357,7 +7343,7 @@ Thus the Keep was designed not merely as:
 \* a fortress,  
 \* or royal seat—
 
-but as a long-term wargriffen citadel.
+but as a long-term warFaelin citadel.
 
 This decision shaped the entire future of:  
 House Vale.
@@ -7373,7 +7359,7 @@ Sylvarin
 centers around this exact decision.
 
 Homerians historically believed:  
-human civilization and wargriffens could coexist through:
+human civilization and warFaelins could coexist through:
 
 \* stewardship,  
 \* partnership,  
@@ -7399,7 +7385,7 @@ Some even describe it as:
 \> “Building stone upon the sleeping breath of the old beasts.”
 
 To Sylvarins:  
-wargriffens are not military assets.
+warFaelins are not military assets.
 
 They are:
 
@@ -7417,7 +7403,7 @@ and their forest territories.
 
 Homerians counter with a simple argument:
 
-If the griffens objected…  
+If the Faelins objected…  
 why did they stay?
 
 Indeed:  
@@ -7426,7 +7412,7 @@ royal expansion,
 training grounds,  
 and human settlement—
 
-wargriffens have remained consistently attached to:
+warFaelins have remained consistently attached to:
 
 \* the Berg Mirror,  
 \* Vale slopes,  
@@ -7449,20 +7435,20 @@ Because both sides possess evidence.
 
 Sylvarins point toward:
 
-\* shrinking wargriffen numbers,  
+\* shrinking warFaelin numbers,  
 \* habitat fragmentation,  
 \* and the near-collapse of rider traditions.
 
 Homerians point toward:
 
 \* centuries of successful bonding,  
-\* loyal griffen behavior,  
+\* loyal Faelin behavior,  
 \* and repeated voluntary returns to Valeberg.
 
 Most unsettling of all:  
 even after:  
 Elowen Vale died,  
-the surviving wargriffens returned not to the wilds—
+the surviving warFaelins returned not to the wilds—
 
 but to Valeberg.
 
@@ -7472,11 +7458,11 @@ And stayed.
 
 \# THE BERG MIRROR AS SACRED WATER
 
-Among griffen riders,  
+Among Faelin riders,  
 the Berg Mirror is quietly regarded as sacred.
 
 Tradition states:  
-young griffens brought to its shores become calmer.
+young Faelins brought to its shores become calmer.
 
 Riders sometimes immerse:
 
@@ -7487,7 +7473,7 @@ Riders sometimes immerse:
 in its waters before important flights.
 
 Some older riders claim:  
-wargriffens can distinguish Ice Finger water from any other source immediately.
+warFaelins can distinguish Ice Finger water from any other source immediately.
 
 No one knows how.
 
@@ -7520,14 +7506,14 @@ Which makes them politically dangerous.
 Excellent. This finally crystallizes the recent historical timeline of Homeria and gives the current political anxiety real weight.
 
 Before this, the decline of the:  
-Wargriffens  
+WarFaelins  
 felt symbolic.
 
 Now it feels strategic.
 
-The kingdom is not merely nostalgic for griffens.
+The kingdom is not merely nostalgic for Faelins.
 
-It is terrified because griffens were the only thing that truly halted:  
+It is terrified because Faelins were the only thing that truly halted:  
 Nhaledor.
 
 And critically:  
@@ -7548,17 +7534,17 @@ Perfect.
 
 \---
 
-\# THE LAST GREAT WARGRIFFEN AGE
+\# THE LAST GREAT WARFaelin AGE
 
 Under:  
 King Aldric Vale,  
 Homeria experienced the final great age of:  
-Wargriffens.
+WarFaelins.
 
 During Aldric’s early reign,  
-the royal griffen company grew to over:
+the royal Faelin company grew to over:
 
-\#\# thirty wargriffens.
+\#\# thirty warFaelins.
 
 An unprecedented concentration of bonded beasts not seen in generations.
 
@@ -7571,7 +7557,7 @@ Together they became the defining military force of the age.
 
 \---
 
-\# THE WARGRIFFEN COMPANY
+\# THE WARFaelin COMPANY
 
 The royal rider company represented:
 
@@ -7579,7 +7565,7 @@ The royal rider company represented:
 \* the height of Vale prestige,  
 \* and the culmination of centuries of beast-bond traditions.
 
-Wargriffens transformed warfare through:
+WarFaelins transformed warfare through:
 
 \* devastating charge mobility,  
 \* vertical battlefield control,  
@@ -7587,13 +7573,13 @@ Wargriffens transformed warfare through:
 \* fortress traversal,  
 \* and terrifying psychological impact.
 
-Entire formations reportedly broke at the mere sound of descending griffens.
+Entire formations reportedly broke at the mere sound of descending Faelins.
 
 \---
 
 \# WHY NHALEDOR FEARED THEM
 
-Nhaledor possessed no true equivalent to wargriffens.
+Nhaledor possessed no true equivalent to warFaelins.
 
 Their most respected aerial beasts were:
 
@@ -7612,15 +7598,15 @@ But physically incapable of matching:
 \* the mass,  
 \* intelligence,  
 \* endurance,  
-\* or combat presence of full wargriffens.
+\* or combat presence of full warFaelins.
 
-Nhaledori tactics increasingly struggled against coordinated griffen assaults.
+Nhaledori tactics increasingly struggled against coordinated Faelin assaults.
 
 \---
 
 \# THE END OF THE OPEN WARS
 
-At the peak of the griffen company’s power,  
+At the peak of the Faelin company’s power,  
 the final major Nhaledori campaigns abruptly diminished.
 
 Within Homeria,  
@@ -7663,7 +7649,7 @@ whether these disappearances resulted from:
 
 \* assassinations,  
 \* internal Nhaledori conflict,  
-\* griffen warfare,  
+\* Faelin warfare,  
 \* or something more secretive.
 
 \---
@@ -7679,7 +7665,7 @@ Prince Rowan Vale,
 Elowen was killed under mysterious circumstances.
 
 At the time:  
-the griffen company remained near its peak.
+the Faelin company remained near its peak.
 
 The Beastmaster herself—  
 the most feared rider alive—  
@@ -7693,12 +7679,12 @@ this suggested the true conflict had merely changed form.
 \# THE GREAT DECLINE
 
 Over the fifteen years following Elowen’s death,  
-the wargriffen population collapsed catastrophically.
+the warFaelin population collapsed catastrophically.
 
 Today:  
 only:
 
-\#\# four Vale wargriffens remain.
+\#\# four Vale warFaelins remain.
 
 This decline is viewed as:
 
@@ -7722,7 +7708,7 @@ Theories include:
 
 \# THE FOUR REMAINING BEASTS
 
-The surviving royal wargriffens remain housed near:  
+The surviving royal warFaelins remain housed near:  
 Valeberg Keep.
 
 All refuse active warfare.
@@ -7742,7 +7728,7 @@ The Realm now faces a terrifying strategic reality.
 When Aldric was young:  
 Homeria possessed:
 
-\* griffens,  
+\* Faelins,  
 \* momentum,  
 \* unity,  
 \* and military superiority.
@@ -7751,7 +7737,7 @@ Now:
 
 \* the king is old,  
 \* succession is uncertain,  
-\* the griffens are dying,  
+\* the Faelins are dying,  
 \* and the Realm is politically fractured.
 
 Meanwhile:  
@@ -7777,7 +7763,7 @@ Very little is concretely known regarding:
 
 This silence deeply unsettles the court.
 
-Especially older veterans who remember how dangerous the north once was even \*before\* griffen decline.
+Especially older veterans who remember how dangerous the north once was even \*before\* Faelin decline.
 
 \---
 
@@ -7846,7 +7832,7 @@ That is excellent worldbuilding.
 Also:  
 their distrust of birds creates a fascinating contrast with:
 
-\* the griffen reverence of central Homeria.
+\* the Faelin reverence of central Homeria.
 
 To Vale folk:  
 birds symbolize majesty and partnership.
@@ -7972,16 +7958,16 @@ they can predict raids days in advance simply by changes in migration or circlin
 
 \---
 
-\# WHY STONEWALKERS RESPECT GRIFFENS DIFFERENTLY
+\# WHY STONEWALKERS RESPECT FaelinS DIFFERENTLY
 
 Interestingly:  
 their distrust does not fully extend to:  
-Wargriffens.
+WarFaelins.
 
 Most Stonewalkers distinguish sharply between:
 
 \* hawks,  
-\* and griffens.
+\* and Faelins.
 
 To them,  
 hawks are:
@@ -7990,7 +7976,7 @@ hawks are:
 \* scavengers,  
 \* and omens.
 
-Griffens are:
+Faelins are:
 
 \* companions,  
 \* guardians,  
@@ -8026,7 +8012,7 @@ Central Vale culture:
 
 \* admires birds,  
 \* romanticizes flight,  
-\* and celebrates griffen imagery.
+\* and celebrates Faelin imagery.
 
 Border culture:
 
@@ -8063,7 +8049,7 @@ Not immediately.
 
 But potentially.
 
-And because wargriffens reproduce slowly,  
+And because warFaelins reproduce slowly,  
 this becomes politically explosive:  
 the \*future\* of military supremacy may already be gestating.
 
@@ -8103,7 +8089,7 @@ Historically associated with:
 
 \* royal administration,  
 \* military service,  
-\* griffen traditions,  
+\* Faelin traditions,  
 \* and personal loyalty to the Cloak.
 
 Though not among the great ruling houses,  
@@ -8175,7 +8161,7 @@ and
 
 \* a bonded:
 
-\#\# Wargriffen Rider.
+\#\# WarFaelin Rider.
 
 Each achievement alone is extraordinary.
 
@@ -8194,7 +8180,7 @@ Silklance
 Bonded mount of Bartus Thelemius.
 
 A sleek and beautiful female:  
-Wargriffens.
+WarFaelins.
 
 Known for:
 
@@ -8284,7 +8270,7 @@ This development is regarded across the Realm as:
 \* and potentially civilization-changing.
 
 Healthy:  
-Wargriffens  
+WarFaelins  
 can produce:  
 up to a dozen cubs in strong litters.
 
@@ -8294,7 +8280,7 @@ Even a fraction surviving would dramatically alter the future military balance o
 
 \# THE TIMELINE
 
-Wargriffens mature slowly.
+WarFaelins mature slowly.
 
 Estimated timeline:
 
@@ -8310,7 +8296,7 @@ the Realm is effectively waiting upon a future generation.
 \# WHY THIS MATTERS SO MUCH
 
 At present:  
-only four royal wargriffens remain.
+only four royal warFaelins remain.
 
 If Silklance’s litter survives,  
 Homeria may:
@@ -8350,7 +8336,7 @@ Potential threats include:
 
 One terrifying matter now quietly shadows the court:
 
-If new griffens are born…
+If new Faelins are born…
 
 Who will ride them?
 
@@ -8370,7 +8356,7 @@ and beast evolution.
 That gives the setting cohesion.
 
 It also subtly reinforces why:  
-Wargriffens  
+WarFaelins  
 became symbols of Homerian dominance.
 
 Not merely because they were powerful.
@@ -8433,11 +8419,11 @@ whose waters become nearly glasslike beneath the rain.
 
 Historically,  
 Spring Rains heavily favored:  
-Wargriffens.
+WarFaelins.
 
-Griffens adore rain.
+Faelins adore rain.
 
-Especially wargriffens.
+Especially warFaelins.
 
 They become:
 
@@ -8608,10 +8594,10 @@ Crossing the Spines is perilous in any season.
 
 \---
 
-\# GRIFFENS AND WEATHER
+\# FaelinS AND WEATHER
 
-Griffens,  
-particularly wargriffens,  
+Faelins,  
+particularly warFaelins,  
 are famously fond of rain.
 
 Scholars debate why.
@@ -8626,7 +8612,7 @@ Possibilities include:
 
 Whatever the reason,  
 riders historically noted:  
-griffens become visibly invigorated during storms.
+Faelins become visibly invigorated during storms.
 
 Many veterans believed:  
 the old royal companies were nearly unbeatable during wet campaigns.
@@ -8652,7 +8638,7 @@ Major offensives typically waited for:
 Dry Heat.
 
 Meanwhile:  
-King Aldric Vale’s great wargriffen campaigns  
+King Aldric Vale’s great warFaelin campaigns  
 often deliberately launched during:  
 Spring Rains,  
 forcing northern forces into unfavorable conditions.
@@ -8827,12 +8813,12 @@ Kartos himself genuinely believed he was civilizing the Realm.
 
 \---
 
-\# THE GRIFFEN MYSTERY
+\# THE Faelin MYSTERY
 
 Most disturbing of all:
 
 During the occupation,  
-the griffens largely abandoned:  
+the Faelins largely abandoned:  
 Valeberg Keep.
 
 Not extinct.
@@ -8852,7 +8838,7 @@ Attempts by northern forces to:
 the beasts appear to have failed completely.
 
 No reliable account exists of a true:  
-Nhaledori wargriffen rider.
+Nhaledori warFaelin rider.
 
 This event permanently shaped:  
 Homerian suspicion of northern beast mysticism.
@@ -8862,7 +8848,7 @@ And much of the later folklore surrounding:
 \* Nhaledori sensuality,  
 \* beast rites,  
 \* fertility myths,  
-\* and erotic griffen symbolism
+\* and erotic Faelin symbolism
 
 originates from this period.
 
@@ -8920,7 +8906,7 @@ Agnes the Frigid
 Euric’s sister.
 
 One of the earliest confirmed:  
-wargriffen riders  
+warFaelin riders  
 after the occupation years.
 
 Feared for her cold battlefield discipline.
@@ -8938,11 +8924,11 @@ Valeberg Thistle.
 
 \---
 
-\# THE RETURN OF THE WARGRIFFENS
+\# THE RETURN OF THE WARFaelinS
 
 The decisive symbolic moment of Euric’s campaign came when:  
 two fully grown:  
-Wargriffens  
+WarFaelins  
 joined the liberation force.
 
 To the people,  
@@ -8983,7 +8969,7 @@ Not everyone with Vale ancestry bears one.
 But strong marks are widely associated with:  
 legitimacy,  
 leadership,  
-and griffen favor.
+and Faelin favor.
 
 Especially after:  
 Euric’s liberation.
@@ -9052,7 +9038,7 @@ becomes the natural convergence point for:
 \* succession intrigue,  
 \* espionage,  
 \* old rivalries,  
-\* griffen politics,  
+\* Faelin politics,  
 \* religious tension,  
 \* and Seraphine’s personal arc.
 
@@ -9181,7 +9167,7 @@ searching for answers to questions no surviving text fully explains.
 
 Some modern scholars suspect:  
 he was investigating:  
-griffens.
+Faelins.
 
 Others believe:  
 royal bloodlines.
@@ -9251,7 +9237,7 @@ This timing is intentional.
 Spring Rain symbolizes:  
 renewal,  
 memory,  
-and griffen favor.
+and Faelin favor.
 
 Dry Heat symbolizes:  
 campaigning,  
@@ -9401,7 +9387,7 @@ That distinction matters enormously in aristocratic mythmaking.
 Especially in a realm obsessed with:
 
 \* lineage,  
-\* griffen favor,  
+\* Faelin favor,  
 \* and thistle marks.
 
 This also beautifully explains why:  
@@ -9484,7 +9470,7 @@ Eldest child and heir to:
 House Mason.
 
 A renowned:  
-wargriffen rider  
+warFaelin rider  
 and border commander.
 
 Massive,  
@@ -9544,7 +9530,7 @@ Nalen Mason Vale.
 A monstrous physical specimen.
 
 Broad enough that soldiers joke:  
-he is himself a wargriffen mount.
+he is himself a warFaelin mount.
 
 Short-tempered,  
 fiercely loyal,  
@@ -11605,7 +11591,7 @@ Especially because:
 
 \* they are allied-but-separate,  
 \* spiritually adjacent yet divergent,  
-\* and deeply tied to griffens, mist forests, and older traditions.
+\* and deeply tied to Faelins, mist forests, and older traditions.
 
 They should sound:
 
@@ -11666,7 +11652,7 @@ Sylvarin philosophy centers around:
 \* old growth,  
 \* and living rhythm.
 
-Where Homeria builds around the griffens,  
+Where Homeria builds around the Faelins,  
 Sylvarin believes one must live beside them.
 
 This subtle distinction defines centuries of tension.
@@ -11777,7 +11763,7 @@ People change.
 
 \#\# “The beast chooses twice.”
 
-Common griffen saying.
+Common Faelin saying.
 
 Meaning:  
 bonding is mutual.
@@ -12433,7 +12419,7 @@ A massive, formidable warrior:
 \* proud,  
 \* hotheaded,  
 \* charismatic,  
-\* and among the few modern griffen riders.
+\* and among the few modern Faelin riders.
 
 Once considered a potential royal consort for:  
 Seraphine Vale.
@@ -12441,7 +12427,7 @@ Seraphine Vale.
 The idea was politically attractive:
 
 \* martial legitimacy,  
-\* griffen bloodlines,  
+\* Faelin bloodlines,  
 \* Draeven loyalty,  
 \* and possible succession strengthening.
 
@@ -12456,7 +12442,7 @@ Both:
 
 \# SWIFT
 
-Darius’ bonded wargriffen:
+Darius’ bonded warFaelin:
 
 \# Swift.
 
@@ -12465,13 +12451,13 @@ A beautiful golden beast.
 After:  
 Elowen Vale  
 died,  
-Swift abandoned military operations alongside the other surviving wargriffens and gathered beneath:  
+Swift abandoned military operations alongside the other surviving warFaelins and gathered beneath:  
 Valeberg Keep.
 
 Importantly:  
 Swift did not sever bond with Darius.
 
-Darius regularly stays near the griffens at:  
+Darius regularly stays near the Faelins at:  
 The Hogpipe Inn,  
 as is customary for riders wishing to remain close to bonded beasts.
 
@@ -12725,7 +12711,7 @@ Instead they excelled in:
 \* and airborne reconnaissance.
 
 Their famed battle hawks,  
-while far smaller than wargriffens,  
+while far smaller than warFaelins,  
 thrived over the Morrow plains:
 
 \* fast,  
@@ -12751,16 +12737,16 @@ Draeven discipline against Nhaledori fluidity.
 
 \---
 
-\# THE GRIFFEN ADVANTAGE
+\# THE Faelin ADVANTAGE
 
 For decades,  
 the deciding factor was:  
 Elowen Vale  
-and the royal wargriffen company.
+and the royal warFaelin company.
 
 At their peak under:  
 King Aldric IV Vale,  
-the company fielded over thirty wargriffens.
+the company fielded over thirty warFaelins.
 
 Nothing else in the known realms could truly contest them directly.
 
@@ -12770,7 +12756,7 @@ Where hawks:
 \* harried,  
 \* and observed,
 
-wargriffens:
+warFaelins:
 
 \* shattered formations,  
 \* annihilated aerial screens,  
@@ -12790,7 +12776,7 @@ Mounted atop:
 
 \# Swift,
 
-his golden wargriffen,  
+his golden warFaelin,  
 he became emblematic of the renewed alliance between:
 
 \* Draeven cavalry doctrine,  
@@ -12798,7 +12784,7 @@ he became emblematic of the renewed alliance between:
 \* royal aerial supremacy.
 
 Many historians argue that:  
-without the griffen riders,  
+without the Faelin riders,  
 the Draevens would eventually have been overwhelmed by attrition and hawk superiority during the long field wars.
 
 Instead,  
@@ -12813,7 +12799,7 @@ Simply no longer worth the cost.
 Excellent. This solves a major worldbuilding problem elegantly:  
 why the:  
 Nhaledori Redbloods  
-remained such a terrifying threat despite the overwhelming battlefield dominance of wargriffens.
+remained such a terrifying threat despite the overwhelming battlefield dominance of warFaelins.
 
 It also transforms the hawks from:  
 mere scouting birds  
@@ -12924,14 +12910,14 @@ Nearly impossible to prepare for psychologically.
 A hawk could survive impaling a human,  
 though usually left wounded and temporarily unfit for combat.
 
-Against wargriffens however,  
+Against warFaelins however,  
 the cost became much steeper.
 
 \---
 
-\# HAWKS VS WARGRIFFENS
+\# HAWKS VS WARFaelinS
 
-One hawk posed little threat to a wargriffen.
+One hawk posed little threat to a warFaelin.
 
 Even several could be driven off.
 
@@ -12943,7 +12929,7 @@ It was:
 
 A full score of plunge strikes,  
 properly timed,  
-could bring down even a mature wargriffen.
+could bring down even a mature warFaelin.
 
 Rare.
 
@@ -12953,10 +12939,10 @@ Especially if the beast was isolated.
 
 \---
 
-\# THE STRATEGY AGAINST THE GRIFFEN COMPANY
+\# THE STRATEGY AGAINST THE Faelin COMPANY
 
 The:  
-Elowen Vale-led griffen company was too devastating to face directly.
+Elowen Vale-led Faelin company was too devastating to face directly.
 
 So the Nhaledori adapted.
 
@@ -12965,13 +12951,13 @@ they:
 
 \* struck multiple fronts simultaneously,  
 \* spread chaos across vast distances,  
-\* and forced the small griffen corps to divide constantly.
+\* and forced the small Faelin corps to divide constantly.
 
 This became the central strategic tension of the late:
 
 \# Northern Wars.
 
-The griffens dominated local engagements.
+The Faelins dominated local engagements.
 
 But they could not be everywhere.
 
@@ -13185,12 +13171,12 @@ Excellent. This makes the hawks feel truly alive culturally instead of just func
 More importantly:  
 it gives the:  
 Nhaledori Redbloods  
-a deeply physical bond ritual that parallels — but sharply contrasts — the griffen traditions of:  
+a deeply physical bond ritual that parallels — but sharply contrasts — the Faelin traditions of:  
 Homeria  
 and:  
 Sylvarin.
 
-The griffens choose.
+The Faelins choose.
 
 The hawks must be survived.
 
@@ -13308,7 +13294,7 @@ who already distrust birds deeply.
 
 But among:
 
-\* griffen riders,  
+\* Faelin riders,  
 \* beast scholars,  
 \* and certain Mouraine circles,  
   there exists reluctant fascination.
@@ -13455,7 +13441,7 @@ Especially in open terrain.
 \# THE CLAW LIFT
 
 Though incapable of carrying riders like:  
-Wargriffens,  
+WarFaelins,  
 Nhaledori hawks are still immensely powerful.
 
 A mature war hawk can:
@@ -13503,7 +13489,7 @@ This became one of the great strategic realities of the:
 \# THE RAIN ADVANTAGE
 
 Meanwhile:  
-Wargriffens  
+WarFaelins  
 famously thrive in rain.
 
 They:
@@ -13556,7 +13542,7 @@ Excellent. This finally explains why the wars became:
 
 And the answer is beautifully biological rather than magical.
 
-The hawks are not merely fighting griffens.
+The hawks are not merely fighting Faelins.
 
 They are:
 
@@ -13589,16 +13575,16 @@ of Nhaledori war hawks.
 
 Meanwhile the entire kingdom rarely maintained more than:  
 three dozen living:  
-Wargriffens  
+WarFaelins  
 at once.
 
 And even that was considered extraordinary.
 
 \---
 
-\# THE GRIFFEN LIMIT
+\# THE Faelin LIMIT
 
-Wargriffens reproduce painfully slowly.
+WarFaelins reproduce painfully slowly.
 
 A successful cubbing from a healthy female might produce:  
 up to a dozen cublets.
@@ -13617,7 +13603,7 @@ and:
 Elowen Vale,  
 the process barely sustained losses.
 
-The war itself consumed griffens faster than nature could replace them.
+The war itself consumed Faelins faster than nature could replace them.
 
 Thus most battlefields saw only:  
 small rider companies.
@@ -13635,7 +13621,7 @@ Only a handful of legendary engagements ever gathered larger concentrations.
 
 This led to a long-standing military question:
 
-\#\# Why didn’t the Nhaledori simply overwhelm the griffens through attrition?
+\#\# Why didn’t the Nhaledori simply overwhelm the Faelins through attrition?
 
 Rain helped the defenders.
 
@@ -13656,7 +13642,7 @@ Yet they did not.
 
 Modern martial scholars increasingly agree on a deeply uncomfortable conclusion:
 
-The hawks fear the griffens.
+The hawks fear the Faelins.
 
 Not their riders.
 
@@ -13672,7 +13658,7 @@ A warhawk may:
 \* impale armored men,  
 \* or plunge through shield lines without hesitation.
 
-Yet near mature wargriffens,  
+Yet near mature warFaelins,  
 their behavior changes.
 
 They become:
@@ -13687,7 +13673,7 @@ Especially in open air.
 The reason remains debated.
 
 Some argue:  
-griffens are simply apex predators whose presence triggers ancient prey instincts.
+Faelins are simply apex predators whose presence triggers ancient prey instincts.
 
 Others insist the hawks recognize:
 
@@ -13702,10 +13688,10 @@ the effect was battlefield-defining.
 
 \# THE LEAP
 
-A mature wargriffen’s aerial leap is devastating.
+A mature warFaelin’s aerial leap is devastating.
 
 Unlike hawks,  
-griffens do not rely on:  
+Faelins do not rely on:  
 precision stabs  
 or swarming patterns.
 
@@ -13734,9 +13720,9 @@ That hesitation saved lives.
 
 \---
 
-\# THE TRUE PURPOSE OF THE GRIFFEN COMPANY
+\# THE TRUE PURPOSE OF THE Faelin COMPANY
 
-Thus the griffens were never truly battlefield replacements for armies.
+Thus the Faelins were never truly battlefield replacements for armies.
 
 They were:
 
@@ -13784,7 +13770,7 @@ but by preventing collapse.
 * Viceking Kartos the Fearless consolidates control of Valeberg.  
 * Homerian customs restricted or suppressed.  
 * Ashmount Abbey spared and heavily studied by Nhaledori scholars.  
-* Griffens gradually abandon the Vale.
+* Faelins gradually abandon the Vale.
 
 ---
 
@@ -13805,7 +13791,7 @@ but by preventing collapse.
 * Viceking Kartos executed by Euric.  
 * Euric refuses the Nhaledori crown.  
 * The preserved Vale Cloak restored publicly.  
-* Two mature wargriffens fight alongside Euric’s forces.  
+* Two mature warFaelins fight alongside Euric’s forces.  
 * Beginning of the Second Age of Vale.
 
 ---
@@ -13813,7 +13799,7 @@ but by preventing collapse.
 ### **Early Second Age (0–20 S.A.V.)**
 
 * Homerian rule stabilizes.  
-* Griffens slowly return to the Vale.  
+* Faelins slowly return to the Vale.  
 * The rider tradition begins rebuilding.  
 * Houses Mason, Draeven, and Thornewick rise in military importance.
 
@@ -13822,7 +13808,7 @@ but by preventing collapse.
 ### **\~20–40 S.A.V.**
 
 * Reign of Aldric III.  
-* Expansion of royal griffen corps.  
+* Expansion of royal Faelin corps.  
 * Renewed northern pressure begins.
 
 ---
@@ -13836,7 +13822,7 @@ but by preventing collapse.
 * Open Fields campaigns around:  
   Fort Morrow.  
 * Hawk warfare and “Red Blood Rain” tactics become infamous.  
-* Peak wargriffen numbers reach approximately three dozen beasts.
+* Peak warFaelin numbers reach approximately three dozen beasts.
 
 ---
 
@@ -13882,8 +13868,8 @@ but by preventing collapse.
 ### **\~15–16 Years Before Present**
 
 * Elowen Vale dies mysteriously.  
-* Remaining griffen corps begins rapid decline.  
-* Only four wargriffens eventually remain active.
+* Remaining Faelin corps begins rapid decline.  
+* Only four warFaelins eventually remain active.
 
 ---
 
@@ -14154,7 +14140,7 @@ But:
 
 * Agatha is dead,  
 * Aldric is old,  
-* the griffens are dwindling,  
+* the Faelins are dwindling,  
 * Rowan has no formal claim,  
 * and the strongest visible thistle marks increasingly appear outside the direct royal line.
 
@@ -14208,7 +14194,7 @@ This also gives the last decade a very clear tone:
 During this time:
 
 * Aldric visibly ages,  
-* griffen numbers collapse,  
+* Faelin numbers collapse,  
 * Rowan consolidates whisper networks,  
 * succession concerns quietly grow,  
 * and the kingdom survives mostly on:  
@@ -14230,7 +14216,7 @@ is remembered as:
 
 * the end of the Northern Wars,  
 * the death of Elowen,  
-* the collapse of the great griffen age,  
+* the collapse of the great Faelin age,  
 * and the beginning of the kingdom’s uncertainty.
 
 That is powerful historical symmetry.
@@ -14266,7 +14252,7 @@ This creates a beautifully clean emotional structure:
 (0–74)
 
 * reconstruction,  
-* griffen resurgence,  
+* Faelin resurgence,  
 * Agatha’s courtly years,  
 * Elowen’s rise.
 
@@ -14279,7 +14265,7 @@ This creates a beautifully clean emotional structure:
 * Agatha gone,  
 * Elowen becomes symbolic heart of the realm,  
 * northern pressure intensifies,  
-* griffen corps reaches its final peak.
+* Faelin corps reaches its final peak.
 
 # **Third Era**
 
@@ -14289,7 +14275,7 @@ This creates a beautifully clean emotional structure:
 
 * Elowen dead,  
 * wars ended but unresolved,  
-* griffens dwindling,  
+* Faelins dwindling,  
 * Rowan watching,  
 * Aldric aging,  
 * succession uncertainty growing beneath peace.
@@ -14604,7 +14590,7 @@ The Black Push fully erupts.
 Elowen Vale  
 begins reinforcing the border continuously with larger concentrations of:
 
-# **wargriffen riders.**
+# **warFaelin riders.**
 
 Remembering Elowen’s warning,  
 Lady Carmenere Vale  
@@ -14629,7 +14615,7 @@ This is where she meets:
 * Rowan,  
 * Blade Tovas,  
 * Mim Hanna,  
-* the griffen riders,  
+* the Faelin riders,  
 * and the martial life of the Vale.
 
 Meanwhile:  
@@ -14661,7 +14647,7 @@ Massive simultaneous hawk assaults strike:
 * quarries,  
 * and supply caravans.
 
-Griffen losses become irreplaceable.
+Faelin losses become irreplaceable.
 
 Entire rider companies disappear.
 
@@ -14680,7 +14666,7 @@ pursues into the Spines.
 She never returns.
 
 Days later:  
-her griffen is found riderless,  
+her Faelin is found riderless,  
 wandering south.
 
 The war ends almost immediately afterward.
@@ -14739,7 +14725,7 @@ Elowen had already become notorious for:
 
 * flying too deep into Spine territory,  
 * scouting impossible rock corridors,  
-* and returning from regions no griffen rider should have crossed.
+* and returning from regions no Faelin rider should have crossed.
 
 Many riders considered it suicidal.
 
@@ -14762,7 +14748,7 @@ The enemy lived:
 
 # **beyond the rocks.**
 
-Thus she repeatedly forced herself and her griffens into:
+Thus she repeatedly forced herself and her Faelins into:
 
 * narrow ravines,  
 * hidden stone valleys,  
@@ -14772,7 +14758,7 @@ Thus she repeatedly forced herself and her griffens into:
 Places where:
 
 * hawks maneuvered better,  
-* griffens struggled,  
+* Faelins struggled,  
 * and southern maps failed entirely.
 
 ---
@@ -14904,7 +14890,7 @@ hope remained unusually strong.
 
 Until:
 
-# **the griffen returned alone.**
+# **the Faelin returned alone.**
 
 That was the moment belief broke.
 
@@ -15611,10 +15597,10 @@ That distinction keeps him from becoming a generic glory-seeker.
 
 ---
 
-# **Relationship With Griffens**
+# **Relationship With Faelins**
 
 Critical:  
-Cassian idolizes griffens,  
+Cassian idolizes Faelins,  
 but has never bonded one.
 
 Only a few remain at Morrow now,  
@@ -15628,7 +15614,7 @@ He grew up hearing:
 
 Part of him still believes:  
 if given the chance,  
-a griffen would choose him.
+a Faelin would choose him.
 
 Which may or may not be true.
 
@@ -15944,7 +15930,7 @@ Yes. That lands beautifully.
 
 And it gives us:
 
-# **the surviving griffen.**
+# **the surviving Faelin.**
 
 Which your world absolutely needed.
 
@@ -15962,13 +15948,13 @@ That changes everything emotionally.
 
 ---
 
-# **The Griffen**
+# **The Faelin**
 
 ## **Swift**
 
 Swift
 
-One of the last great wargriffens of the western companies.
+One of the last great warFaelins of the western companies.
 
 Bonded to:  
 Darius Draeven  
@@ -16029,7 +16015,7 @@ Would not enter the aerie.
 
 Some riders believed she was dying from grief.
 
-Others argued wargriffens simply do not survive long after losing bonded riders.
+Others argued warFaelins simply do not survive long after losing bonded riders.
 
 Yet she did.
 
@@ -16351,7 +16337,7 @@ At the time, the Vale possessed no royal significance. It was valued simply beca
 * defensible,  
 * and geographically central.
 
-Wild griffens already roamed the land during these ages. They were feared creatures:
+Wild Faelins already roamed the land during these ages. They were feared creatures:
 
 * territorial,  
 * violent,  
@@ -16410,9 +16396,9 @@ The mark predates:
 * the Vale kings,  
 * and likely organized Homerian orthodoxy itself.
 
-Around this same era, the first known griffen bondings began occurring.
+Around this same era, the first known Faelin bondings began occurring.
 
-Why griffens accepted the marked remains unknown.
+Why Faelins accepted the marked remains unknown.
 
 No consensus exists among scholars. Theories include:
 
@@ -16468,7 +16454,7 @@ This period left profound scars upon later Homerian religion, folklore, and iden
 
 Eventually, surviving marked lineages learned to:
 
-* properly bond griffens,  
+* properly bond Faelins,  
 * coordinate riders,  
 * and organize aerial warfare.
 
@@ -16476,7 +16462,7 @@ This transformed civilization completely.
 
 The Rider Wars began.
 
-For the first time in history, griffens became:
+For the first time in history, Faelins became:
 
 * military assets,  
 * political symbols,  
@@ -16507,7 +16493,7 @@ Some scholars claim they:
 Others argue the Ashen gradually assimilated into surrounding populations and ceased existing as a distinct civilization.
 
 Their defeat marked the beginning of:  
-the Golden Griffen Era.
+the Golden Faelin Era.
 
 ---
 
@@ -16521,17 +16507,17 @@ The victorious rider clans soon fractured politically and philosophically.
 
 Disputes emerged regarding:
 
-* griffen authority,  
+* Faelin authority,  
 * centralized rule,  
 * inheritance,  
 * religion,  
 * and the political role riders should hold within society.
 
-Some believed griffens should belong solely to rulers.
+Some believed Faelins should belong solely to rulers.
 
 Others believed riders served the Realm rather than crowns.
 
-Others feared concentrated griffen power entirely.
+Others feared concentrated Faelin power entirely.
 
 These disagreements eventually divided the rider coalitions into separate kingdoms and traditions.
 
@@ -16560,7 +16546,7 @@ the Age of the Vale.
 Rule centralized around:  
 Valeberg.
 
-The griffen rider traditions became formalized.
+The Faelin rider traditions became formalized.
 
 The early proto-houses consolidated:
 
@@ -16573,11 +16559,11 @@ The Vale kings established themselves not merely as rulers, but as stabilizing s
 
 ---
 
-# **THE GOLDEN AGE OF GRIFFENS**
+# **THE GOLDEN AGE OF FaelinS**
 
 ## **0–250 AV**
 
-For roughly two and a half centuries, griffens shaped Homerian civilization.
+For roughly two and a half centuries, Faelins shaped Homerian civilization.
 
 Though never numerous, riders transformed:
 
@@ -16598,7 +16584,7 @@ The Realm flourished.
 
 The thistle gradually spread through noble intermarriage, and most major houses eventually possessed at least several rider bloodlines.
 
-During this period, griffens became deeply embedded into Homerian identity:  
+During this period, Faelins became deeply embedded into Homerian identity:  
 not merely as weapons,  
 but as sacred symbols of:
 
@@ -16618,7 +16604,7 @@ Ashvault Abbey was founded near the ancient Ashen territories beside the Scholar
 Originally, its scholars sought to study:
 
 * the ruins of the Ashen,  
-* the origins of griffens,  
+* the origins of Faelins,  
 * and the mystery of the marked.
 
 Over time, the Abbey became one of the Realm’s great centers of:
@@ -16685,7 +16671,7 @@ The occupation reshaped the Realm profoundly.
 
 During this era:
 
-* griffens nearly vanished,  
+* Faelins nearly vanished,  
 * rider traditions collapsed,  
 * and many marked bloodlines disappeared.
 
@@ -16693,11 +16679,11 @@ Homerian stories claim the occupiers attempted:
 
 * forced bonding,  
 * unnatural experimentation,  
-* and profane practices upon griffens.
+* and profane practices upon Faelins.
 
 Whether these accounts are entirely true remains uncertain.
 
-Importantly, the invaders never successfully established lasting griffen rider traditions of their own.
+Importantly, the invaders never successfully established lasting Faelin rider traditions of their own.
 
 At least according to surviving Homerian memory.
 
@@ -16711,7 +16697,7 @@ After sixty years of occupation, resistance forces unified beneath:
 Blademaster Euric,  
 a warrior remembered for bearing a sharp and unmistakable thistle mark.
 
-During the final liberation campaigns, two griffens unexpectedly appeared ridden by:
+During the final liberation campaigns, two Faelins unexpectedly appeared ridden by:
 
 * Euric’s sister Agnes,  
 * and his cousin and bannerman Ferdinandus.
@@ -16739,7 +16725,7 @@ Modern Homerian chronology dates from this restoration.
 
 The restored Realm rebuilt cautiously.
 
-Griffen populations slowly recovered, though never to their former heights.
+Faelin populations slowly recovered, though never to their former heights.
 
 At peak modern strength, approximately thirty bonded riders existed across the Realm.
 
@@ -16831,7 +16817,7 @@ Southern houses financed campaigns.
 
 Valeberg reorganized the royal armies.
 
-Griffen riders deployed continuously.
+Faelin riders deployed continuously.
 
 Northern casualties became catastrophic.
 
@@ -16857,7 +16843,7 @@ Near the apparent end of the Northern Wars, Elowen Vale pursued retreating enemy
 She vanished.
 
 Days later:  
-her griffen Bowstring returned riderless.
+her Faelin Bowstring returned riderless.
 
 Shortly afterward, the invasions collapsed unexpectedly.
 
@@ -16883,7 +16869,7 @@ Outwardly, the Realm prospers.
 But beneath the surface:
 
 * succession fears,  
-* weakening griffen numbers,  
+* weakening Faelin numbers,  
 * southern militarization,  
 * political distrust,  
 * and unresolved northern trauma  
@@ -16942,7 +16928,7 @@ Calwell Caldris.
 
 Bearer of the thistle mark.
 
-Fermentina became the last great rider of House Caldris and arguably the greatest griffen rider the house ever produced.
+Fermentina became the last great rider of House Caldris and arguably the greatest Faelin rider the house ever produced.
 
 Her bonded mount:
 
@@ -16956,7 +16942,7 @@ The beast possessed:
 * immense speed,  
 * and terrifying battlefield precision.
 
-Soldiers nicknamed the griffen:
+Soldiers nicknamed the Faelin:
 
 # **the Void**
 
@@ -16966,17 +16952,17 @@ because at full flight it seemed less like a creature and more like a darkness t
 
 # **THE ROYAL AERIES**
 
-As custom dictated, once Fermentina bonded her griffen she was commanded to join:  
+As custom dictated, once Fermentina bonded her Faelin she was commanded to join:  
 the Royal Aeries.
 
 This reflected longstanding Vale doctrine:  
-griffens ultimately served the Realm before individual houses.
+Faelins ultimately served the Realm before individual houses.
 
 Fermentina embraced the duty fully.
 
 She served under:  
 King Aldric Vale  
-throughout the growing northern conflicts and rose to command her own griffen company.
+throughout the growing northern conflicts and rose to command her own Faelin company.
 
 By the later years of the Northern Wars, she had become:
 
@@ -17013,7 +16999,7 @@ Southern houses financed campaigns.
 
 Valeberg reorganized royal logistics.
 
-The griffen companies deployed continuously.
+The Faelin companies deployed continuously.
 
 The bloodiest years became remembered collectively as:
 
@@ -17036,7 +17022,7 @@ the Vale itself.
 
 Fermentina led the interception.
 
-The battle became one of the defining griffen engagements of the war.
+The battle became one of the defining Faelin engagements of the war.
 
 Fermentina died during the fighting.
 
@@ -17064,7 +17050,7 @@ House Caldris might never have fallen.
 
 The grievance was not simple selfishness.
 
-Many southern houses genuinely questioned whether the Vale’s centralized griffen doctrine had become unfair.
+Many southern houses genuinely questioned whether the Vale’s centralized Faelin doctrine had become unfair.
 
 Their argument was increasingly simple:
 
@@ -17138,7 +17124,7 @@ Neither brother trusts the other fully.
 
 # **NIGHT HAS COME**
 
-After Fermentina’s death, her griffen:
+After Fermentina’s death, her Faelin:
 
 # **Night Has Come**
 
@@ -17158,13 +17144,13 @@ It came willingly.
 Some say:  
 to mourn beside Bowstring.
 
-Others believe the old griffens understood one another in ways humans never fully grasped.
+Others believe the old Faelins understood one another in ways humans never fully grasped.
 
 ---
 
-# **THE FOUR REMAINING GRIFFENS**
+# **THE FOUR REMAINING FaelinS**
 
-By the modern era, only four known wargriffens remain alive within the Realm.
+By the modern era, only four known warFaelins remain alive within the Realm.
 
 Among them are:
 
@@ -17180,9 +17166,9 @@ But rumors now spread that:
 
 The implications are staggering.
 
-Healthy griffens may produce large litters.
+Healthy Faelins may produce large litters.
 
-For the first time in generations, the Realm must imagine the possible return of griffen numbers not seen since early Second Age recovery.
+For the first time in generations, the Realm must imagine the possible return of Faelin numbers not seen since early Second Age recovery.
 
 And because:  
 Night Has Come  
@@ -17193,11 +17179,11 @@ old political wounds reopen immediately.
 
 # **THE MODERN FEAR**
 
-The possible rebirth of griffenstock resurrects ancient unresolved questions:
+The possible rebirth of Faelinstock resurrects ancient unresolved questions:
 
 Who should command the riders?
 
-Should griffens remain centralized beneath:  
+Should Faelins remain centralized beneath:  
 the Vale and the Royal Aeries?
 
 Or should great houses retain their own riders for regional defense?
@@ -17206,7 +17192,7 @@ To southern houses like Caldris, the answer feels increasingly obvious.
 
 To the Vale, such fragmentation risks returning the Realm to the fractured rider conflicts that once nearly destroyed it.
 
-Thus the future of the griffens may become not merely a military question.
+Thus the future of the Faelins may become not merely a military question.
 
 But the central political crisis of the Realm itself.
 
@@ -17222,7 +17208,7 @@ But the central political crisis of the Realm itself.
 * Expulsion of Viceking Kartos  
 * Beginning of the Second Age of the Vale  
 * Euric crowned King of the Restored Realm  
-* Agnes and Ferdinandus appear with wargriffens during the liberation battles
+* Agnes and Ferdinandus appear with warFaelins during the liberation battles
 
 ---
 
@@ -17247,8 +17233,8 @@ But the central political crisis of the Realm itself.
 
 ### **c. 20 SAV**
 
-* Royal Griffen Census formalized  
-* Griffenstock recovery efforts begin
+* Royal Faelin Census formalized  
+* Faelinstock recovery efforts begin
 
 ---
 
@@ -17284,9 +17270,9 @@ But the central political crisis of the Realm itself.
 
 ### **c. 45–55 SAV**
 
-* Peak late Second Age griffen recovery  
+* Peak late Second Age Faelin recovery  
 * Roughly thirty active bonded riders across the Realm  
-* Expansion of Royal Griffen Companies
+* Expansion of Royal Faelin Companies
 
 ---
 
@@ -17324,7 +17310,7 @@ But the central political crisis of the Realm itself.
 ### **c. 70–74 SAV**
 
 * Massive northern casualties  
-* Continuous griffen deployment  
+* Continuous Faelin deployment  
 * Draeven military prestige reaches modern peak
 
 ---
@@ -17387,7 +17373,7 @@ But the central political crisis of the Realm itself.
 
 * Night Has Come leaves Seahaven voluntarily  
 * Night Has Come arrives at Valeberg  
-* Remaining griffens increasingly centralized around the Vale
+* Remaining Faelins increasingly centralized around the Vale
 
 ---
 
@@ -17422,7 +17408,7 @@ But the central political crisis of the Realm itself.
 ### **c. 97–99 SAV**
 
 * Rumors of Silklance pregnancy begin spreading  
-* Debate over griffen ownership quietly resurfaces among great houses  
+* Debate over Faelin ownership quietly resurfaces among great houses  
 * Southern interest in independent military capability increases
 
 ---
@@ -17432,7 +17418,7 @@ But the central political crisis of the Realm itself.
 * Present story era  
 * Centennial commemorations approach  
 * Houses maneuver politically amid succession uncertainty  
-* Renewed debate over armies, griffens, and royal authority
+* Renewed debate over armies, Faelins, and royal authority
 
 —
 
@@ -17535,7 +17521,7 @@ Abbey-connected nobility, clerical patrons, archivist bloodlines, judicial house
 
 # **HOUSE VALE — RIDER-ALIGNED FAMILIES**
 
-Minor but prestigious bloodlines historically associated with griffen traditions and thistle-bearing ancestry.
+Minor but prestigious bloodlines historically associated with Faelin traditions and thistle-bearing ancestry.
 
 * Aerwyn  
 * Luthanor  
@@ -17638,7 +17624,7 @@ Some historians believe this relative tolerance explains why relations between e
 
 # **THE FOUNDATION SPLIT**
 
-After the defeat of the Ashen and the Rider Wars, the Thorne peoples fractured politically during the debates surrounding griffens and centralized rule.
+After the defeat of the Ashen and the Rider Wars, the Thorne peoples fractured politically during the debates surrounding Faelins and centralized rule.
 
 Many western and central Thorne bloodlines joined the newly formed:
 
@@ -17680,7 +17666,7 @@ Though now deeply associated with:
 
 * the Vale,  
 * military service,  
-* griffen traditions,  
+* Faelin traditions,  
 * and royal administration,
 
 the Thornhills descend originally from western Thorne marcher clans that allied early with the Vale kings during the Foundation period.
@@ -17730,13 +17716,13 @@ A disagreement over:
 
 —
 
-# **WARGRIFFENS**
+# **WARFaelinS**
 
 ## **Canon Overview**
 
-Wargriffens are among the rarest and most revered living creatures in Homeria.
+WarFaelins are among the rarest and most revered living creatures in Homeria.
 
-Though commonly grouped with ordinary griffens, they are fundamentally different in:
+Though commonly grouped with ordinary Faelins, they are fundamentally different in:
 
 * scale,  
 * intelligence,  
@@ -17755,11 +17741,11 @@ They are living symbols of:
 
 ---
 
-# **COMMON GRIFFENS**
+# **COMMON FaelinS**
 
-Ordinary griffens are widespread throughout Homeria and neighboring lands.
+Ordinary Faelins are widespread throughout Homeria and neighboring lands.
 
-A regular griffen resembles a massive birdcat roughly the size and build of an adult bull.
+A regular Faelin resembles a massive birdcat roughly the size and build of an adult bull.
 
 Their bodies are covered not in fur, but in thousands of flattened feather-like hairs called:
 
@@ -17775,7 +17761,7 @@ These soft plumes overlap like scales and vary in coloration:
 
 The head resembles that of a large cat, though instead of a traditional muzzle they possess a small elegant beak integrated smoothly into the face.
 
-Common griffens possess small wing-like protrusions near the shoulders, though these are vestigial and incapable of supporting movement.
+Common Faelins possess small wing-like protrusions near the shoulders, though these are vestigial and incapable of supporting movement.
 
 They are generally:
 
@@ -17791,7 +17777,7 @@ Historically they were used in:
 * fishing support,  
 * and transport in harsher regions where horses struggled.
 
-Though omnivorous, griffens strongly prefer fish and meat.
+Though omnivorous, Faelins strongly prefer fish and meat.
 
 Without proper feeding they may hunt opportunistically, though they are not particularly efficient predators.
 
@@ -17805,13 +17791,13 @@ Even occupying armies rarely consumed them willingly for long.
 
 ---
 
-# **THE WARGRIFFENS**
+# **THE WARFaelinS**
 
-Wargriffens are vastly larger and more formidable than their common cousins.
+WarFaelins are vastly larger and more formidable than their common cousins.
 
-An adult WarGriffen may stand nearly twice the size of a common griffen, with immense musculature moving visibly beneath hardened plume-hide.
+An adult WarFaelin may stand nearly twice the size of a common Faelin, with immense musculature moving visibly beneath hardened plume-hide.
 
-Unlike ordinary griffens, WarGriffen plumes calcify into dense armored scales that shimmer under rainfall and torchlight.
+Unlike ordinary Faelins, WarFaelin plumes calcify into dense armored scales that shimmer under rainfall and torchlight.
 
 Their appearance is mesmerizing:
 
@@ -17821,16 +17807,16 @@ Their appearance is mesmerizing:
 
 These wings are fully feathered.
 
-Griffen feathers are thick, heavy, and layered more like hanging drapery than bird plumage.
+Faelin feathers are thick, heavy, and layered more like hanging drapery than bird plumage.
 
-Though incapable of true flight, WarGriffens use their wings to:
+Though incapable of true flight, WarFaelins use their wings to:
 
 * stabilize immense leaps,  
 * traverse cliffs,  
 * glide across great distances,  
 * and maneuver with terrifying speed.
 
-For all their immense size, WarGriffens are astonishingly agile.
+For all their immense size, WarFaelins are astonishingly agile.
 
 Their movement is frequently compared to:
 
@@ -17840,7 +17826,7 @@ Their movement is frequently compared to:
 
 All four limbs terminate in taloned claws capable of carrying substantial weight, including armed riders.
 
-A properly mounted WarGriffen can carry:
+A properly mounted WarFaelin can carry:
 
 * one rider comfortably,  
 * two only under exceptional necessity.
@@ -17849,7 +17835,7 @@ A properly mounted WarGriffen can carry:
 
 # **TEMPERAMENT**
 
-Wargriffens are not domesticated creatures.
+WarFaelins are not domesticated creatures.
 
 Even Homerian military doctrine acknowledges:
 
@@ -17859,7 +17845,7 @@ Even Homerian military doctrine acknowledges:
 * grief response,  
 * and selective obedience.
 
-No king commands a griffen absolutely.
+No king commands a Faelin absolutely.
 
 They choose:
 
@@ -17867,17 +17853,17 @@ They choose:
 * whom to trust,  
 * and sometimes whether to fight at all.
 
-This distinction forms the philosophical foundation of griffen culture throughout the Realm.
+This distinction forms the philosophical foundation of Faelin culture throughout the Realm.
 
 ---
 
 # **DIET**
 
-Wargriffens sustain themselves primarily through fish.
+WarFaelins sustain themselves primarily through fish.
 
-Large water sources are therefore considered essential to any long-term griffen habitation.
+Large water sources are therefore considered essential to any long-term Faelin habitation.
 
-A starving WarGriffen may hunt:
+A starving WarFaelin may hunt:
 
 * deer,  
 * livestock,  
@@ -17891,15 +17877,15 @@ Instead, they display unusual restraint for apex creatures.
 
 ---
 
-# **GRIFFENSTOCKS**
+# **FaelinSTOCKS**
 
 A:
 
-## **griffenstock**
+## **Faelinstock**
 
-is a secluded nesting ground where griffens gather to mate, birth, and rear their young.
+is a secluded nesting ground where Faelins gather to mate, birth, and rear their young.
 
-Both ordinary griffens and WarGriffens may inhabit the same stock.
+Both ordinary Faelins and WarFaelins may inhabit the same stock.
 
 All known stocks share several features:
 
@@ -17923,7 +17909,7 @@ Once settled, she leaves rarely throughout gestation.
 
 # **THE VALEBERG STOCK**
 
-The only confirmed griffenstock within Homeria proper lies beneath:
+The only confirmed Faelinstock within Homeria proper lies beneath:
 
 ## **Valeberg Keep.**
 
@@ -17933,7 +17919,7 @@ This sacred site predates the modern kingdom itself.
 
 The stock is maintained by:
 
-## **griffenhandlers**
+## **Faelinhandlers**
 
 under authority of the:
 
@@ -17943,9 +17929,9 @@ Outside the deeper nesting cavern lie:
 
 ## **the Outer Aeries**
 
-informal resting and gathering grounds where WarGriffens historically emerged to interact with riders and visitors.
+informal resting and gathering grounds where WarFaelins historically emerged to interact with riders and visitors.
 
-The public may approach the Outer Aeries during festivals and Fairdays, though griffens themselves choose whether to appear.
+The public may approach the Outer Aeries during festivals and Fairdays, though Faelins themselves choose whether to appear.
 
 Children commonly gather near the fences hoping for glimpses of the creatures.
 
@@ -17955,20 +17941,20 @@ Nearby along the lakeside stands:
 
 ## **the Hogpipe Inn**
 
-the traditional lodging place of riders and griffenwardens, many of whom preferred remaining close to their mounts rather than sleeping in noble chambers above.
+the traditional lodging place of riders and Faelinwardens, many of whom preferred remaining close to their mounts rather than sleeping in noble chambers above.
 
 ---
 
 # **ORIGINS**
 
-The true origin of WarGriffens remains unknown.
+The true origin of WarFaelins remains unknown.
 
 Folktales claim:  
-ordinary griffen cubs once “grew wings and flew.”
+ordinary Faelin cubs once “grew wings and flew.”
 
 Modern scholars reject such stories as biologically implausible.
 
-No confirmed case exists in recorded history of a common griffen transforming into a WarGriffen.
+No confirmed case exists in recorded history of a common Faelin transforming into a WarFaelin.
 
 Competing theories persist:
 
@@ -17998,7 +17984,7 @@ Why this connection exists remains one of the Realm’s greatest mysteries.
 
 # **THE FIRST RIDERS**
 
-Approximately seven centuries ago, WarGriffens began bonding selectively with marked individuals centered around the Vale.
+Approximately seven centuries ago, WarFaelins began bonding selectively with marked individuals centered around the Vale.
 
 This transformed the balance of power among the old clans and initiated centuries of conflict eventually culminating in:
 
@@ -18010,25 +17996,25 @@ This transformed the balance of power among the old clans and initiated centurie
 
 # **THE ROYAL AERIES**
 
-Following the Foundation, WarGriffens were centralized beneath the Crown through the institution known as:
+Following the Foundation, WarFaelins were centralized beneath the Crown through the institution known as:
 
 ## **the Royal Aeries.**
 
 The governing doctrine declared:
 
-Griffens serve the Realm before they serve their birth houses.
+Faelins serve the Realm before they serve their birth houses.
 
 This policy prevented individual houses from monopolizing aerial power, though resentment persisted for centuries among distant noble families.
 
 At their wartime height during the Northern Wars, the Royal Aeries maintained approximately:
 
-## **thirty-four living WarGriffens.**
+## **thirty-four living WarFaelins.**
 
 ---
 
 # **THE OCCUPATION**
 
-During the Kartosi Occupation, the griffens abandoned the Valeberg stock entirely.
+During the Kartosi Occupation, the Faelins abandoned the Valeberg stock entirely.
 
 The invaders never successfully bonded them.
 
@@ -18036,7 +18022,7 @@ Though the Nhaledori experimented heavily in attempts to understand the creature
 
 For sixty years the stock remained silent.
 
-Many believed the griffens gone forever.
+Many believed the Faelins gone forever.
 
 Their eventual return during the Restoration became foundational to the mythology of the Second Age of the Vale.
 
@@ -18044,9 +18030,9 @@ Their eventual return during the Restoration became foundational to the mytholog
 
 # **MODERN DECLINE**
 
-The Northern Wars devastated the WarGriffen population.
+The Northern Wars devastated the WarFaelin population.
 
-Continuous deployment, battlefield losses, and rider deaths nearly destroyed the old griffen order.
+Continuous deployment, battlefield losses, and rider deaths nearly destroyed the old Faelin order.
 
 Following the deaths of:
 
@@ -18057,7 +18043,7 @@ Following the deaths of:
 
 the surviving population collapsed catastrophically.
 
-Only four confirmed living WarGriffens remain:
+Only four confirmed living WarFaelins remain:
 
 * Bowstring,  
 * Silklance,  
@@ -18079,7 +18065,7 @@ is now regarded across the Realm as:
 * politically explosive,  
 * and potentially civilization-changing.
 
-WarGriffen gestation is extremely slow and poorly understood.
+WarFaelin gestation is extremely slow and poorly understood.
 
 Terms may last:
 
@@ -18098,7 +18084,7 @@ This is extremely strong politically because it creates a quiet constitutional c
 You’ve now created three overlapping tensions simultaneously:
 
 * succession uncertainty,  
-* griffen decline,  
+* Faelin decline,  
 * and ambiguity of military authority.
 
 And all three intersect around:
@@ -18115,12 +18101,12 @@ A few especially important implications emerge naturally from this canon:
 
 Historically, the Beastmaster became something closer to:
 
-* steward of the griffens,  
+* steward of the Faelins,  
 * interpreter of rider doctrine,  
 * political mediator between houses,  
 * and living symbol of aerial legitimacy.
 
-Because griffens cannot simply be ordered,  
+Because Faelins cannot simply be ordered,  
 the Beastmaster’s authority depends heavily on:
 
 * personal prestige,  
@@ -18147,7 +18133,7 @@ That fits him perfectly.
 
 Especially this logic:
 
-“If the griffens will not ride, there are no Aeries to lead.”
+“If the Faelins will not ride, there are no Aeries to lead.”
 
 That sounds exactly like the kind of statement that becomes famous across the Realm.
 
@@ -18161,7 +18147,7 @@ The old order is dead.
 
 ### **Traditionalists hear:**
 
-The griffens themselves reject restoration.
+The Faelins themselves reject restoration.
 
 ### **Southern houses hear:**
 
@@ -18206,7 +18192,7 @@ Tovas likely believes:
 the Realm requires structure.
 
 Bartus likely believes:  
-the griffens are not responding because the Realm itself is broken.
+the Faelins are not responding because the Realm itself is broken.
 
 Neither man is wrong.
 
@@ -18225,7 +18211,7 @@ Especially because:
 
 * Swift outlived Darius,  
 * Cassian is his son,  
-* and the griffen allows the visits.
+* and the Faelin allows the visits.
 
 That matters.
 
@@ -18262,7 +18248,7 @@ Perfect.
 
 ---
 
-## **7\. The surviving four griffens now form a symbolic map of the Realm**
+## **7\. The surviving four Faelins now form a symbolic map of the Realm**
 
 Without even intending to, you’ve made them represent the great political blocs:
 
@@ -18289,12 +18275,12 @@ it matters more than ever.
 Why?
 
 Because everyone understands:  
-if griffens return in numbers,  
+if Faelins return in numbers,  
 the Beastmaster may instantly become the second most powerful military office in the Realm again.
 
 And now the houses are quietly asking:
 
-Who will control the next age of griffens?
+Who will control the next age of Faelins?
 
 That is an outstanding foundation for the opening political atmosphere of the story.
 
@@ -18318,7 +18304,7 @@ Many historians quietly identify the event as one of the moments that permanentl
 
 * the great houses,  
 * the Royal Aeries,  
-* and the future of the griffens.
+* and the future of the Faelins.
 
 ---
 
@@ -18359,11 +18345,11 @@ Even as a child, he was regarded as exceptional:
 
 # **TRUTHWALKER**
 
-At seventeen years of age during the height of the Northern Wars, Zoros bonded the WarGriffen:
+At seventeen years of age during the height of the Northern Wars, Zoros bonded the WarFaelin:
 
 ## **Truthwalker.**
 
-Truthwalker was young by griffen standards and still undergoing rider conditioning alongside Zoros himself.
+Truthwalker was young by Faelin standards and still undergoing rider conditioning alongside Zoros himself.
 
 The pairing immediately drew attention across the Realm.
 
@@ -18436,7 +18422,7 @@ Accounts differ regarding the exact circumstances of their deaths.
 
 Some claim Truthwalker shielded the boy after a catastrophic fall.
 
-Others insist the griffen continued fighting after Zoros had already been slain.
+Others insist the Faelin continued fighting after Zoros had already been slain.
 
 Northern veterans often refuse to discuss the details directly.
 
@@ -18455,7 +18441,7 @@ The death devastated:
 Privately, many believe this tragedy fundamentally changed her relationship with:
 
 * the Vale,  
-* the griffens,  
+* the Faelins,  
 * and the rider tradition itself.
 
 For Elowen, the event became a lasting burden.
@@ -18494,13 +18480,13 @@ Even decades later, older veterans of the Northern Wars still speak carefully wh
 
 —
 
-Ah, that's much better—and much stranger—which is exactly what griffens should be.
+Ah, that's much better—and much stranger—which is exactly what Faelins should be.
 
 What you're describing is not merely a preference.
 
 It's a **bonding window**.
 
-The griffen isn't selecting a future commander.
+The Faelin isn't selecting a future commander.
 
 It's selecting a human at a very specific stage of development.
 
@@ -18512,9 +18498,9 @@ I'd canonize it roughly as:
 
 ### **The Bonding Years**
 
-Centuries of observation have established one of the few universally accepted truths regarding WarGriffen bonding:
+Centuries of observation have established one of the few universally accepted truths regarding WarFaelin bonding:
 
-A griffen almost always chooses a human between ten and fifteen years of age.
+A Faelin almost always chooses a human between ten and fifteen years of age.
 
 Younger children are rarely acknowledged.
 
@@ -18524,13 +18510,13 @@ While exceptions exist in the oldest records, they are so uncommon that most sch
 
 The reason remains unknown.
 
-Some suggest the griffens seek minds not yet fully formed.
+Some suggest the Faelins seek minds not yet fully formed.
 
 Others argue they respond to qualities present during adolescence that disappear with maturity.
 
 Among riders themselves, the common saying is simply:
 
-"The griffen chooses the child, not the knight."
+"The Faelin chooses the child, not the knight."
 
 ---
 
@@ -18595,7 +18581,7 @@ If Seraphine is:
 
 * 5 years old after Zoros's death,
 
-then Carmenere knows she may only have a handful of years before griffens begin taking interest.
+then Carmenere knows she may only have a handful of years before Faelins begin taking interest.
 
 The clock is already running.
 
@@ -18607,13 +18593,13 @@ This may be the most important consequence.
 
 If bonding requires:
 
-* a living griffen,  
+* a living Faelin,  
 * a marked child,  
 * and a narrow developmental window,
 
 then missed opportunities are permanent.
 
-If a generation of griffens disappears:
+If a generation of Faelins disappears:
 
 you cannot simply train replacements.
 
@@ -18625,7 +18611,7 @@ You must wait for:
 
 That could take decades.
 
-Which perfectly explains why twenty years after the war the Realm still has only four surviving griffens and no new riders.
+Which perfectly explains why twenty years after the war the Realm still has only four surviving Faelins and no new riders.
 
 The mechanism itself is painfully slow.
 
@@ -18645,7 +18631,7 @@ Longer than most friendships.
 
 Which makes Silklance's pregnancy emotionally significant for Bartus in a way few humans could understand.
 
-He isn't witnessing the possible return of griffens.
+He isn't witnessing the possible return of Faelins.
 
 He's watching his oldest companion become a parent.
 
@@ -18755,7 +18741,7 @@ Now consider what follows.
 From 69 to 85:
 
 * the kingdom fights for survival,  
-* griffens die,  
+* Faelins die,  
 * riders die,  
 * the Royal Aeries collapse.
 
@@ -19007,11 +18993,11 @@ The truth may well be both.
 
 Excellent. This actually solves a major worldbuilding problem we were starting to run into.
 
-Earlier, we had been treating WarGriffens as though they simply dwindled because the war was long.
+Earlier, we had been treating WarFaelins as though they simply dwindled because the war was long.
 
 The Red Blood Rain gives us the mechanism.
 
-Not every griffen death needs a heroic duel.
+Not every Faelin death needs a heroic duel.
 
 Many died because the Nhaledori eventually learned how to kill them.
 
@@ -19023,7 +19009,7 @@ Looking at the broader timeline now:
 
 ### **First Age of the Vale (0–250 AV)**
 
-WarGriffens dominate warfare.
+WarFaelins dominate warfare.
 
 For nearly 250 years:
 
@@ -19031,7 +19017,7 @@ For nearly 250 years:
 * no doctrine exists to counter them,  
 * riders are the decisive battlefield arm.
 
-The realm begins believing griffens are nearly invincible.
+The realm begins believing Faelins are nearly invincible.
 
 Not immortal.
 
@@ -19053,7 +19039,7 @@ Better doctrine.
 
 The lesson learned by Kartos is simple:
 
-Do not fight the griffen.
+Do not fight the Faelin.
 
 Fight the rider.
 
@@ -19077,7 +19063,7 @@ This is important.
 
 The restored Vale inherits:
 
-* griffens,  
+* Faelins,  
 * traditions,  
 * songs,  
 * pride.
@@ -19086,9 +19072,9 @@ The Nhaledori inherit:
 
 * experience.
 
-For a century they remember how griffens die.
+For a century they remember how Faelins die.
 
-Homeria largely remembers how griffens win.
+Homeria largely remembers how Faelins win.
 
 ---
 
@@ -19138,7 +19124,7 @@ Thousands of troops.
 
 Cavalry maneuvering.
 
-Griffen companies overhead.
+Faelin companies overhead.
 
 Then:
 
@@ -19172,7 +19158,7 @@ Horses collapsing.
 
 Men skewered.
 
-Griffens suddenly vulnerable.
+Faelins suddenly vulnerable.
 
 The sky itself becoming a weapon.
 
@@ -19188,7 +19174,7 @@ Not merely because he kills the High Captain.
 
 But because he does so during the battle that proves:
 
-The griffens can lose.
+The Faelins can lose.
 
 The psychological effect would be enormous.
 
@@ -19240,7 +19226,7 @@ Break the kingdom before the kingdom recovers.
 
 ---
 
-## **Why Only Four Griffens Remain**
+## **Why Only Four Faelins Remain**
 
 The answer no longer needs to be:
 
@@ -19250,13 +19236,13 @@ Instead:
 
 For sixteen years:
 
-* hawks hunt griffens,  
+* hawks hunt Faelins,  
 * hawks hunt riders,  
 * hawks force constant redeployment,  
 * hawks deny rest,  
 * hawks deny concentration.
 
-The griffens still dominate local engagements.
+The Faelins still dominate local engagements.
 
 They still win battles.
 
@@ -19272,7 +19258,7 @@ They're exhausted
 
 Bled white.
 
-A century of renewed griffenry reduced from 34 active war mounts to:
+A century of renewed Faelinry reduced from 34 active war mounts to:
 
 * Bowstring  
 * Silklance  
@@ -19319,7 +19305,7 @@ Known for long-distance deployments and independent operations.
 
 Fermentina's company fits naturally here.
 
-The name evokes griffen flight without explicitly saying so.
+The name evokes Faelin flight without explicitly saying so.
 
 ---
 
@@ -19448,7 +19434,7 @@ The Mother.
 
 So a veteran might say:
 
-"I lost my griffen with the Sentinel."
+"I lost my Faelin with the Sentinel."
 
 or
 
@@ -19464,7 +19450,7 @@ That's the kind of language military traditions naturally develop over centuries
 
 # **THE ROYAL AERIES OF HOMERIA**
 
-## **Registered WarGriffen Riders at the Outbreak of the Northern Wars (69 SAV)**
+## **Registered WarFaelin Riders at the Outbreak of the Northern Wars (69 SAV)**
 
 ---
 
@@ -19578,7 +19564,7 @@ Lasting sixteen years, the conflict consumed most of the northern kingdom and re
 
 By the war's conclusion:
 
-* over thirty wargriffens had been lost,  
+* over thirty warFaelins had been lost,  
 * countless settlements abandoned,  
 * Fort Morrow nearly overrun,  
 * Stonemason Hall partially ruined,  
@@ -19683,7 +19669,7 @@ They assumed it was merely another larger-than-usual border campaign.
 
 The Royal Aeries responded aggressively.
 
-Wargriffens dominated local engagements.
+WarFaelins dominated local engagements.
 
 Repeated victories reinforced the belief that the invasion would soon collapse.
 
@@ -19713,7 +19699,7 @@ The tactic:
 * shattered cavalry,  
 * disrupted infantry,  
 * killed riders,  
-* and occasionally brought down griffens.
+* and occasionally brought down Faelins.
 
 The effect was psychological as much as military.
 
@@ -19817,7 +19803,7 @@ The battle became known as:
 
 ## **The Weeping of Morrow**
 
-Numerous griffens and riders were lost during the engagement.
+Numerous Faelins and riders were lost during the engagement.
 
 ---
 
@@ -19883,7 +19869,7 @@ The Royal Aeries slowly vanished.
 
 One rider at a time.
 
-One griffen at a time.
+One Faelin at a time.
 
 Until only four remained:
 
@@ -19925,7 +19911,7 @@ Several days later:
 
 returned alone.
 
-The great griffen wandered south riderless.
+The great Faelin wandered south riderless.
 
 Elowen Vale was never found.
 
@@ -19967,15 +19953,798 @@ Homeria failed to defeat Nhaledor.
 
 The war ended only when both had spent everything they were willing to lose.
 
-And with the disappearance of Elowen Vale, the age of the Royal Aeries effectively came to an end. The thirty-four wargriffens that entered the conflict never returned. Only four wargriffens survived the war:
+And with the disappearance of Elowen Vale, the age of the Royal Aeries effectively came to an end. The thirty-four warFaelins that entered the conflict never returned. Only four warFaelins survived the war:
 
 Bowstring, Silklance, Night Has Come, and Swift.
 
-All four still reside within the Valeberg Griffenstock.
+All four still reside within the Valeberg Faelinstock.
 
 No rider has mounted any of them since the end of the war.
 
 Their continued survival is considered by many a miracle.
 
 Their future remains one of the kingdom's most fiercely debated questions.
+
+—-
+
+Rowan is not the Cloak Whisperer. He is too young. Yes. This is *much* stronger.
+
+Because now the:
+
+# **Whisperers**
+
+become an institution of the Realm,  
+not merely Rowan’s personal network.
+
+That gives Homeria proper governmental weight.
+
+And the role:
+
+# **Cloak Whisperer**
+
+is excellent.
+
+It sounds ancient,  
+slightly feared,  
+and distinctly Homerian.
+
+Not “spymaster.”  
+Too crude.
+
+Cloak Whisperer feels:
+
+* ceremonial,  
+* judicial,  
+* religiously adjacent,  
+* and politically dangerous.
+
+Exactly right.
+
+Making him:  
+House Mouraine  
+also solves several structural problems elegantly.
+
+Because Mouraine already embodies:
+
+* restraint,  
+* judgment,  
+* moral rigor,  
+* institutional continuity,  
+* and proximity to sacred law.
+
+So a Mouraine noble overseeing royal intelligence creates wonderful tension:  
+the man responsible for secrecy and covert action comes from the kingdom’s most morally austere traditions.
+
+That’s excellent texture.
+
+And if he has served:
+
+# **for a decade,**
+
+then he predates Rowan’s rise.
+
+Meaning:  
+Prince Rowan Vale  
+becomes:
+
+* brilliant,  
+* unusually effective,  
+* increasingly influential,  
+* but still institutionally junior.
+
+Much better balance.
+
+It also creates excellent ambiguity around Rowan’s reputation.
+
+Publicly:
+
+* intelligent,  
+* composed,  
+* scholarly,  
+* politically useful.
+
+Internally among the Whisperers:
+
+* astonishingly successful,  
+* unnervingly effective,  
+* strangely well-informed,  
+* and increasingly difficult to evaluate.
+
+And now Seraphine slots into the structure perfectly.
+
+Because:  
+Seraphine Vale  
+is not officially part of the organization.
+
+She is:
+
+# **Rowan’s secret.**
+
+Which is FAR more interesting.
+
+That means:
+
+* the Cloak Whisperer does not fully know,  
+  or perhaps only suspects,  
+* operations cannot be formally recorded,  
+* Rowan’s successes appear almost supernatural,  
+* and Seraphine herself exists outside institutional protection.
+
+Dangerous.
+
+Especially if Rowan keeps presenting:
+
+* extracted intelligence,  
+* compromised nobles,  
+* eliminated threats,  
+* and solved infiltrations  
+  as products of his own methods.
+
+Sooner or later,  
+someone in the Whisperers should begin quietly asking:
+
+“How is he doing this?”
+
+And because Rowan is:
+
+* charismatic,  
+* a thistle bearer,  
+* Elowen’s son,  
+* war-born,  
+* intellectually gifted,  
+  people *want* to believe in his brilliance.
+
+That’s important.
+
+The Realm is helping create the myth around him.
+
+Meanwhile the truth underneath is tragic:  
+his rise partially rests upon exploiting the suffering of someone he likely cares for deeply.
+
+Excellent tension.
+
+And the Cloak Whisperer himself becomes fascinating because he can serve as:
+
+* mentor,  
+* rival,  
+* moral counterweight,  
+* or eventual threat.
+
+Especially if he is the kind of man who values:
+
+# **order above affection.**
+
+A Mouraine man might tolerate espionage as:  
+necessary burden.
+
+But what happens if he learns Rowan’s true methods?
+
+Would he see:
+
+* pragmatic necessity?
+
+Or:
+
+* corruption entering the Realm through the very institution sworn to protect it?
+
+That is fertile ground.
+
+—--
+
+I think this is a significant improvement over the "30 years ago" version because it ties Erithiel directly into one of the defining events of modern Homerian history: the Restoration.
+
+The current version also gives both sides legitimate grievances rather than making the split purely philosophical.
+
+What emerges is not a rebellion against faith.
+
+It's a debate about **what knowledge is for**.
+
+---
+
+# **THE REFORMATION OF KNOWLEDGE**
+
+The modern relationship between Ashvault Abbey and Erithiel cannot be understood without understanding the years immediately following the Restoration.
+
+When the occupation of Vice King Kartos finally ended and the Second Age of the Vale began, Homeria found itself victorious but diminished.
+
+Much had survived.
+
+Much had not.
+
+Entire archives had been lost.
+
+Ancient traditions had fractured.
+
+Knowledge that once seemed secure proved incomplete.
+
+Many younger scholars emerged from the occupation deeply dissatisfied with the role Ashvault had played during those years.
+
+Not because the Abbey had failed in its duties.
+
+Quite the opposite.
+
+The clergy:
+
+* tended the wounded,  
+* comforted the bereaved,  
+* preserved surviving records,  
+* sheltered refugees,  
+* and maintained what remained of Homerian identity.
+
+Yet to some this no longer seemed enough.
+
+When the kingdom needed answers regarding:
+
+* enemy tactics,  
+* military logistics,  
+* weather patterns,  
+* fortification design,  
+* navigation,  
+* medicine,  
+* beast behavior,  
+* and warFaelin husbandry,
+
+the Abbey often had little to offer.
+
+Its attention remained directed toward:
+
+* doctrine,  
+* history,  
+* law,  
+* scripture,  
+* and preservation.
+
+Among many younger scholars a troubling question emerged:
+
+How had Homeria regained its freedom, yet learned so little from the occupation itself?
+
+---
+
+# **SEVREN AND SASHA**
+
+At the center of the debate stood two Mouraines.
+
+### **Sevren Mouraine**
+
+Eldest surviving Mouraine and head of the house.
+
+And his niece:
+
+### **Sasha Erithiel Mouraine**
+
+Already regarded as one of the brightest minds of her generation.
+
+The disagreement between them was never one of intelligence.
+
+Both were brilliant.
+
+Nor was it one of loyalty.
+
+Both loved the realm.
+
+The disagreement concerned purpose.
+
+Sevren believed Ashvault's foremost responsibility after sixty years of occupation was restoration.
+
+To rebuild:
+
+* doctrine,  
+* continuity,  
+* legal scholarship,  
+* historical record,  
+* and intellectual orthodoxy.
+
+The realm had nearly forgotten itself.
+
+Someone needed to preserve what remained.
+
+Sasha agreed.
+
+But believed preservation alone was insufficient.
+
+The kingdom had survived an occupation, lost its Faelins, witnessed foreign military innovations, and emerged into a changing world.
+
+To her, merely rebuilding the old structures meant refusing to learn from catastrophe.
+
+---
+
+# **THE FOUNDING OF ERITHIEL**
+
+## **14 SAV**
+
+Over time Sasha gathered support from:
+
+* reform-minded scholars,  
+* military veterans,  
+* merchants,  
+* engineers,  
+* physicians,  
+* and several influential noble patrons.
+
+With their backing she established a new scholarly citadel within the Scholar's Forest.
+
+Close enough to Ashvault to remain connected.
+
+Far enough to remain independent.
+
+The institution became known simply as:
+
+## **Erithiel**
+
+Though common folk soon began referring to it as:
+
+House Erithiel.
+
+A name that continues to irritate everyone involved.
+
+---
+
+# **THE TWO SISTER INSTITUTIONS**
+
+Over the decades that followed, Ashvault and Erithiel gradually settled into an uneasy coexistence.
+
+Though outsiders often describe them as rivals, scholars within both institutions usually reject the term.
+
+They are better understood as sister traditions.
+
+### **Ashvault Abbey**
+
+Dedicated to:
+
+* law,  
+* doctrine,  
+* history,  
+* theology,  
+* records,  
+* tradition,  
+* preservation.
+
+Its purpose is to remember.
+
+---
+
+### **Erithiel**
+
+Dedicated to:
+
+* mathematics,  
+* astronomy,  
+* medicine,  
+* engineering,  
+* natural philosophy,  
+* languages,  
+* cartography,  
+* warFaelin studies,  
+* practical sciences.
+
+Its purpose is to discover.
+
+---
+
+# **MODERN VIEW**
+
+A popular saying throughout the Scholar's Forest summarizes the relationship:
+
+Ashvault remembers what was.
+
+Erithiel asks what may yet be.
+
+Another, usually spoken by scholars after too much wine, is less charitable:
+
+Ashvault keeps the answers.
+
+Erithiel keeps the questions.
+
+Neither institution fully trusts the other.
+
+Neither can comfortably exist without the other.
+
+And despite decades of arguments, letters, debates, corrections, rebuttals, and occasional insults, the scholars of both continue to walk the same roads through the Scholar's Forest, pursuing the same goal by different means:
+
+**the understanding of truth.**
+
+---
+
+I especially like anchoring the founding at **14 SAV**. It means Erithiel is old enough to be established and respected, but young enough that many senior nobles still remember the controversy surrounding its creation. That keeps the tension alive in the present-day story.
+
+—-**FAELINS**
+
+Among all creatures native to Homeria, none occupy a place more revered than the Faelins.
+
+To foreigners they are often described as:
+
+"great cats."
+
+While not inaccurate, Homerians tend to regard the description as incomplete.
+
+Faelins are not simply animals.
+
+They are companions, workers, symbols, mysteries, and in rare cases, instruments of history itself.
+
+Their origins are unknown.
+
+Neither Ashvault Abbey nor Erithiel possesses reliable records explaining where they first came from, and both institutions continue to debate their place in the natural world.
+
+---
+
+# **COMMON FAELINS**
+
+The most widespread variety is known simply as:
+
+## **The Faelin**
+
+Faelins resemble enormous domestic cats.
+
+Unlike lions or tigers, they possess:
+
+* rounded faces,  
+* broad bodies,  
+* expressive ears,  
+* long tails,  
+* and surprisingly gentle features.
+
+Their proportions remain unmistakably feline.
+
+A faelin appears less like a predator enlarged and more like an ordinary cat made impossible.
+
+Most stand shoulder-high to a horse.
+
+Larger examples rival oxen in size.
+
+Their coats are typically patterned:
+
+* rosettes,  
+* spots,  
+* marbling,  
+* dapples,  
+* and mottled combinations.
+
+Solid-colored specimens exist but are uncommon.
+
+---
+
+# **TEMPERAMENT**
+
+Faelins are intelligent, independent creatures.
+
+Unlike horses, they do not readily obey.
+
+Unlike dogs, they do not seek approval.
+
+Instead they form attachments to:
+
+* places,  
+* routines,  
+* familiar people,  
+* and occasionally entire families.
+
+A faelin cooperates because it chooses to.
+
+This tendency has frustrated generations of handlers and delighted generations of children.
+
+---
+
+# **DIET**
+
+Faelins are omnivorous but strongly favor fish.
+
+Though capable of surviving on:
+
+* grains,  
+* fruits,  
+* roots,  
+* and vegetables,
+
+they thrive near reliable waterways.
+
+A hungry faelin will hunt when necessary.
+
+Fortunately they are generally poor pursuit predators and rarely threaten livestock.
+
+Most settlements keeping faelins maintain access to:
+
+* rivers,  
+* ponds,  
+* marshes,  
+* lakes,  
+* or coastal fisheries.
+
+---
+
+# **FAELINSTOCKS**
+
+Wild faelins gather in secluded breeding grounds known as:
+
+## **Faelinstocks**
+
+These sites are considered sacred throughout Homeria.
+
+Known stocks invariably contain:
+
+* fresh water,  
+* abundant fish,  
+* heavy mist,  
+* limited disturbance,  
+* and natural shelter.
+
+When carrying young, female faelins construct large nests using:
+
+* moss,  
+* branches,  
+* roots,  
+* reeds,  
+* and other natural materials.
+
+Mothers remain close to the nest for extended periods, venturing out only briefly to feed.
+
+---
+
+# **GREAT FAELINS**
+
+Far rarer than common faelins are the legendary creatures formally known as:
+
+## **Great Faelins**
+
+Though soldiers and common folk more often refer to them as:
+
+## **WarFaelins**
+
+Great Faelins differ dramatically from their smaller cousins.
+
+They are colossal creatures whose largest examples rival elephants in size.
+
+Yet despite their mass they remain astonishingly agile.
+
+Their most recognizable features include:
+
+* immense feathered wings,  
+* reinforced shoulders,  
+* powerful hindquarters,  
+* and extraordinary leaping ability.
+
+Contrary to popular myth, WarFaelins cannot truly fly.
+
+Their wings instead allow:
+
+* impossible leaps,  
+* controlled descents,  
+* cliff traversal,  
+* and remarkable maneuverability across broken terrain.
+
+Witnesses often describe the sight of a WarFaelin crossing a ravine as:
+
+"a mountain forgetting its own weight."
+
+---
+
+# **FAELINMANE**
+
+Unlike common faelins, whose coats remain soft and supple, Great Faelins possess a unique outer fur known as:
+
+## **Faelinmane**
+
+Faelinmane consists of dense hardened clumps of fur that condense into overlapping flakes resembling natural armor.
+
+From a distance the texture appears almost scaled.
+
+Up close it remains unmistakably fur.
+
+This adaptation provides considerable protection against:
+
+* weather,  
+* claws,  
+* blades,  
+* and arrows.
+
+The material is highly prized.
+
+Historically, naturally shed faelinmane was collected and preserved by the Crown.
+
+---
+
+# **COLORATION**
+
+Most Great Faelins retain the spotted coats common to ordinary faelins.
+
+Rarely however a WarFaelin is born with a vivid solid coat.
+
+These individuals often become the subjects of legend.
+
+Among the most famous examples are:
+
+### **Night Has Come**
+
+Entirely black in fur and wing.
+
+### **Silklance**
+
+Known for her pale silver-white coat.
+
+### **Bowstring**
+
+Deep russet and brown.
+
+### **Swift**
+
+Dark grey with silver markings.
+
+Such coloration is uncommon enough that many rural folk interpret it as an omen.
+
+---
+
+# **THE BOND**
+
+The greatest mystery surrounding Great Faelins is their relationship with certain humans.
+
+Throughout history only a small number of individuals have successfully formed lasting bonds with them.
+
+These bonds cannot be forced.
+
+Neither wealth, status, nor military rank guarantees acceptance.
+
+The Faelin chooses.
+
+Most known riders possess:
+
+## **The Valeberg Thistle**
+
+or one of its lesser hereditary variants.
+
+Why this occurs remains unknown.
+
+No institution has produced a satisfactory explanation.
+
+---
+
+# **THE ROYAL CATTERIES**
+
+The military institution historically responsible for WarFaelins is known as:
+
+## **The Royal Catteries**
+
+At its height the Royal Catteries maintained:
+
+* bonded riders,  
+* faelinwardens,  
+* breeding records,  
+* training traditions,  
+* and wartime deployment of Great Faelins.
+
+The organization reached its greatest strength shortly before the Northern Wars.
+
+At that time:
+
+### **Thirty-Four WarFaelins**
+
+served the Crown.
+
+These were organized into six companies:
+
+* Company of the Cloak  
+* Company of the Wing  
+* Company of the Stone  
+* Company of the Sentinel  
+* Company of the Mirror  
+* Company of the Mother
+
+Together they represented the most powerful military force in Homeria.
+
+---
+
+# **THE CATWARDEN OF THE CLOAK**
+
+The commander of the Royal Catteries bears the title:
+
+## **Catwarden of the Cloak**
+
+The office is among the oldest in the kingdom.
+
+Responsibilities include:
+
+* stewardship of the WarFaelins,  
+* rider training,  
+* preservation of bond traditions,  
+* supervision of the Royal Catteries,  
+* and care of the Valeberg Faelinstock.
+
+Though technically subordinate to the First BladeMarshal, Catwardens historically enjoyed unusual autonomy.
+
+The reason was simple:
+
+WarFaelins could not be treated as ordinary military assets.
+
+Their trust had to be earned.
+
+The last Catwarden was:
+
+## **Elowen Vale**
+
+Bond of Bowstring.
+
+No successor has been appointed.
+
+---
+
+# **THE VALEBERG FAELINSTOCK**
+
+The most famous faelinstock in Homeria lies beneath:
+
+## **Valeberg Keep**
+
+Ancient tunnels descend beneath the fortress into a vast moss-covered cavern surrounding a hidden lagoon fed by the Berg Mirror.
+
+The site is maintained by:
+
+* the Steward of the Cloak,  
+* Faelinwardens,  
+* and the Keepmaster's staff.
+
+Beyond the inner nesting grounds lie the:
+
+## **Outer Catteries**
+
+Historic resting grounds where WarFaelins once gathered in large numbers.
+
+Visitors may approach the Outer Catteries.
+
+Entry into the stock itself remains heavily restricted.
+
+On Fairdays children often gather near the fences hoping for a rare glimpse of the beasts.
+
+Nearby stands the:
+
+## **Hogpipe Inn**
+
+Traditional gathering place of riders, handlers, wardens, and veterans.
+
+Many preferred its simple rooms to the luxury of Valeberg Keep.
+
+---
+
+# **THE LAST FOUR**
+
+The Northern Wars devastated the WarFaelin population.
+
+Of the thirty-four known WarFaelins serving at the outbreak of the conflict, only four survived:
+
+* Bowstring  
+* Silklance  
+* Night Has Come  
+* Swift
+
+These survivors eventually returned to the Valeberg Faelinstock.
+
+No rider has mounted them since the war.
+
+Their continued existence is viewed by many as a miracle.
+
+---
+
+# **THE RETURN OF HOPE**
+
+For nearly a century many believed the WarFaelin line was ending.
+
+That assumption changed when:
+
+## **Silklance**
+
+was confirmed pregnant.
+
+The announcement spread rapidly throughout Homeria.
+
+With it came renewed hopes that the ancient line may yet continue.
+
+It also revived an older question long thought settled:
+
+If new riders are born,
+
+will they belong to the Crown,
+
+to their houses,
+
+or to the WarFaelins who choose them?
+
+This version fully removes griffen terminology and makes the Faelins feel like a native cornerstone of Homerian identity rather than a fantasy creature imported from elsewhere.
+
+— end of v0.2 \#\#\#\#\#\#\#\#\#\#\#
 
